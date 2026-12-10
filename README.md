@@ -4,14 +4,14 @@
 
 | | Jobs | With Salary | Verified |
 |--|------|-------------|----------|
-| **Europe & Middle East as of 8-Dec-2026 21:17 UTC** | **9,480** | **2,024** | **9,480** |
+| **Europe & Middle East as of 9-Dec-2026 23:59 UTC** | **9,508** | **2,028** | **9,502** |
 
 > Upload your CV at [wagey.gg](https://wagey.gg?ref=github) for smart matching and one-click apply.
 
 ## Other Regions
 
 - [**All regions (main list)**](https://github.com/7-of-9/wagey-gg-remote-tech-jobs)
-- [**Asia-Pacific**](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs) — 3,353 jobs
+- [**Asia-Pacific**](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs) — 3,377 jobs
 
 ---
 
@@ -19,506 +19,506 @@
 
 | Company | Role | Salary USD | Age | |
 |---------|------|------------|-----|---|
-| <img src="https://wagey.gg/api/company-logo?id=eef441f21d4ccb94" alt="" height="16"> uipath | Customer Success Director – South Europe <br><sub>🏢 Paris - Hybrid • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/83f22b585ab97767-customer-success-director-south-europe-at-uipath?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_618c94c9cd732706" alt="" height="16"> preply | Senior II Platform Cloud Engineer <br><sub>🏢 London • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/429d561827ccb075-senior-ii-platform-cloud-engineer-at-preply?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_618c94c9cd732706" alt="" height="16"> preply | Senior II Full-Stack Engineer (Front-... <br><sub>🏢 London • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/22de1deae8f1993d-senior-ii-full-stack-engineer-front-end-heavy-at-preply?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=73cb08d143f893e6" alt="" height="16"> plasma | KYB - Onboarding Analyst (Philippines) <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/44ee3c0c60f0bb1a-kyb-onboarding-analyst-philippines-at-plasma?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=ffa044f5d18974a3" alt="" height="16"> kit | Brand Marketing Manager <br><sub>🌐 Remote - EMEA • EMEA</sub> | $116k/year | 1h | [Apply](https://wagey.gg/jobs/0841a5c761aa4ba0-brand-marketing-manager-at-kit?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> iwoca.co.uk | Senior Full-Stack Engineer - New Cust... <br><sub>🏢 London - Hybrid • EMEA</sub> | $104k–$143k/year | 1h | [Apply](https://wagey.gg/jobs/6b46dc3c5a64d1df-senior-full-stack-engineer-new-customers-at-iwoca-co-uk?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> extrac.ai | Senior Research Analyst - China Focus <br><sub>🏢 London • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/b7cdfd866c145646-senior-research-analyst-china-focus-at-extrac-ai?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_61b96c7defbd8a88" alt="" height="16"> euphoric | Head of Growth Marketing <br><sub>🏢 London - Hybrid • EMEA</sub> | $432k+/year | 1h | [Apply](https://wagey.gg/jobs/adac7c47d6250a76-head-of-growth-marketing-at-euphoric?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_61b96c7defbd8a88" alt="" height="16"> euphoric | Founder's Associate GTM <br><sub>🏢 London • EMEA</sub> | $189k+/year | 1h | [Apply](https://wagey.gg/jobs/e28d15f788bf8065-founder-s-associate-gtm-at-euphoric?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> adaptyv | Bioengineer, Protein Characterization <br><sub>🏢 London • EMEA</sub> |  | 1h | [Apply](https://wagey.gg/jobs/ea695d4f88eaa52c-bioengineer-protein-characterization-at-adaptyv?ref=github) |
-| ░░░░░ | Bioengineer, Binding Assays <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Lab Technician / Research Associate, ... <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Lab Technician / Research Associate, ... <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Sourcing Operations Specialist <br><sub>🌐 Remote - Ukraine, Remote • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Founders Associate <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Lead Data Scientist, Pricing <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Customer Engineer <br><sub>🏢 London, UK (Hybrid) - Hybrid • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Graphic Designer - Packaging  <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Data Modelling Consultant <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Director, Product Manager – Product I... <br><sub>🏢 London • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior GenAI Engineer (UK) <br><sub>🏢 UK • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Privacy Counsel <br><sub>🌐 Remote - Netherlands • EMEA</sub> | $250k/year | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Head of Engineering <br><sub>🏢 New York, New York, United States • EMEA</sub> |  | 3h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Graduate Credit & Strategy Analyst <br><sub>🏢 London • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior BMS Controls Engineer - Techni... <br><sub>🏢 Milan Office - Hybrid • EMEA</sub> | $126k–$160k/year | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Enterprise Business Development Repre... <br><sub>🏢 UK – London - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Channel Account Manager, EMEA <br><sub>🌐 Remote - UK, Remote • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Software Engineer, Coding Agents <br><sub>🏢 London • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Tech Lead, Agent Quality <br><sub>🏢 London • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Client Delivery Lead - Resiflex  <br><sub>🏢 London, UK • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Manager, Solutions Consulting <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Manager, AI Capability & Learning <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Enterprise Account Executive III - Oi... <br><sub>🌐 Remote - EMEA • EMEA</sub> | $281k–$454k/year | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Finance Manager <br><sub>🏢 London • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Customer Education Specialist (German... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Reverse Logistics Coordinator <br><sub>🏢 Leeds, United Kingdom - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | AIT Manager - UK <br><sub>🏢 Inverness, Highland, United Kingdom • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Sales Development Representative <br><sub>🌐 Remote - United Kingdom (Remote) • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Senior Technical Director  <br><sub>🌐 Remote - UK • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Manager, SDR <br><sub>🏢 United Kingdom • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Solutions Architect - NL <br><sub>🌐 Remote - Netherlands • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Solutions Architect - ISR <br><sub>🌐 Remote - Israel • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Lead / Director of Product, Health <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior Procurement Manager <br><sub>🏢 London • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Salesforce Administrator <br><sub>🌐 Remote - France • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Team Manager - Customer Solutions Team <br><sub>🏢 Manchester, England, United Kingdom • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Compliance Officer and MLRO- ADGM <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Manager, Capital Projects <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | EMEA Tax Compliance Lead <br><sub>🏢 Dublin, IE - Hybrid • EMEA</sub> | $384k/year | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Manager, Software Development (EDI) <br><sub>🏢 Edinburgh, UK • EMEA</sub> | $21k/year | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | MSK Teletherapy Physical Therapist / ... <br><sub>🌐 Remote - New London, NH - Europe * • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Software Engineer - (Backend, Python ... <br><sub>🏢 London (GB) • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | AI & Automation Engineer <br><sub>🏢 Europe, Romania - Hybrid • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Fundraising Manager - Science & Tech ... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 4h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Account Executive <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior DevOps Engineer <br><sub>🏢 Ukraine • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Data Engineer <br><sub>🌐 Remote - Poland, Ukraine • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | TPS Intern <br><sub>🏢 Bordeaux, France • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Solution Engineer - Atlassian ... <br><sub>🏢 Spain • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | O&M Coordinator- Madrid <br><sub>🏢 Madrid, Spain • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior Data Scientist, Central Data P... <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Growth and Social Lead, Tech Safari <br><sub>🌐 Remote - Kenya, Nigeria - Europe * • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | MSK Teletherapy Physical Therapist / ... <br><sub>🌐 Remote - Millsboro, DE • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Head of Product – ATB (Above the Box) <br><sub>🏢 London • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Customer Success Manager, Public Sect... <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Product Marketing Manager, AI Native ... <br><sub>🏢 London • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Marketing Campaign Executive (... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior DevOps Engineer <br><sub>🌐 Remote - European Union • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Product Manager, AI <br><sub>🏢 London • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Manager, TPRM <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior Content Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Flight Software Engineer <br><sub>🏢 Reading, UK • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Head of Compliance Data Science & Tec... <br><sub>🌐 Remote - United Kingdom - Remote • EMEA</sub> | $250k/year | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Head of Enterprise Marketing  <br><sub>🏢 London, UK • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior Environments Designer <br><sub>🏢 London, United Kingdom; Manchester, • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Field Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Consultant - Capital Projects <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Talent Acquisition Partner, Commercial <br><sub>🏢 London • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Marketing Demand Generation Manager, ... <br><sub>🌐 Remote - United Kingdom/Remote • EMEA</sub> |  | 7h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | AI Full-Stack Engineer (Creative Tech... <br><sub>🏢 Kyiv, Ukraine • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Finance Manager <br><sub>🌐 Remote - Zilch UK • EMEA</sub> | $540k/year | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Research Scientist Intern - GAIA Worl... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Graduate Transfer Operations Analyst <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Business Development Representative -... <br><sub>🏢 Amsterdam Office • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Partner Solutions Architect <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Product Manager - Defence <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Data Engineer <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior Product Performance Associate  <br><sub>🏢 United Kingdom (Hybrid) - Hybrid • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Associate General Counsel <br><sub>🌐 Remote - \| United Kingdom • EMEA</sub> | $220k/year | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Senior Software Engineer - Member of ... <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Marketing Analyst - Growth & P... <br><sub>🏢 Hybrid - London - Hybrid • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Growth Marketer - Belgium 🇧🇪  <br><sub>🌐 Remote • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | System Engineering Manager, Strategic... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | QA Engineer <br><sub>🏢 United Kingdom - Southampton • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Tax & Entity Structuring Manager <br><sub>🏢 London, UK • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Internal Audit Manager (UK and Intern... <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Product Manager, Merchant Selection <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Enterprise Account Executive - EMEA <br><sub>🏢 United Kingdom • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Frontend Developer - Angular / React ... <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Talent Acquisition Partner FTC, Engin... <br><sub>🏢 London • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Backend Java Engineer (Mid-Level) <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Director, Product & Technology (mater... <br><sub>🏢 London, England, United Kingdom - H • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Head of Product <br><sub>🌐 Remote - United Kingdom, United Sta • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior DevOps Engineer (NXJ-223) <br><sub>🌐 Remote - Kyiv, Kyiv region, Ukraine • EMEA</sub> |  | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior BI Data Scientist <br><sub>🌐 Remote - Lisboa, Lisbon, Portugal • EMEA</sub> | $65k–$81k/year | 10h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Baubarkeitsanalyst:in (w/m/d) <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Sales Development Representative, DACH <br><sub>🌐 Remote - Europe * • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Support Specialist, Safety <br><sub>🏢 EMEA</sub> | $106k/year | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | AI Engineer I (Conversational Intelig... <br><sub>🏢 London • EMEA</sub> |  | 13h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior Business Analytics Manager - C... <br><sub>🏢 EMEA; Sliema, Malta • EMEA</sub> |  | 13h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior Finance Executive <br><sub>🏢 United Kingdom • EMEA</sub> |  | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Lead Big Data Engineer <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Software Engineer, Metadata Ex... <br><sub>🏢 Warsaw, Poland • EMEA</sub> |  | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Intern Communications & PR (m/f/d) <br><sub>🏢 Berlin, Berlin, Germany • EMEA</sub> | $904k/year | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior People Business Partner <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> | $67k/year | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | MLOps Engineer <br><sub>🏢 Bristol, Bristol, United Kingdom -  • EMEA</sub> |  | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior Software Engineer <br><sub>🌐 Remote - France • EMEA</sub> |  | 16h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Mobile Engineer (iOS) - Market... <br><sub>🏢 Paris • EMEA</sub> |  | 17h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Workplace Coordinator <br><sub>🌐 Remote - UK • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Deployment Lead - UAE <br><sub>🏢 Abu Dhabi, UAE - Hybrid • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Business Development Representative  <br><sub>🏢 London • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Solutions Architect <br><sub>🏢 London • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Account Executive  <br><sub>🏢 London • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Client Operations Lead <br><sub>🏢 London, UK • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior Software Engineer - AI Agents <br><sub>🏢 London - Hybrid • EMEA</sub> | $104k–$156k/year | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Product Solutions Consultant - German... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Director of Sales (EMEA) <br><sub>🏢 United Kingdom • EMEA</sub> | $350k/year | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Channel Partner Manager, EMEA <br><sub>🌐 Remote - Europe • EMEA</sub> | $156k–$208k/year | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | GTM Engineer <br><sub>🌐 Remote - UK • EMEA</sub> | $147k/year | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Account Executive, Geo Enterprise - S... <br><sub>🏢 France • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Partner Activation Lead, EMEA <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Sales Development Representative (SDR... <br><sub>🌐 Remote - London • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Manager, Global Events <br><sub>🌐 Remote - UK • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Software Engineer, Data Search (Inter... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Sales Strategy & Planning Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 20h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Head of Strategy and Revenue Ops — Pa... <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Customer Support Specialist <br><sub>🏢 Vilnius, Lithuania • EMEA</sub> | $19k/year | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Marketing Technology & Operations Lea... <br><sub>🏢 Dublin, Ireland • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Talent Engineer <br><sub>🏢 London • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Talent Partner, GTM & Customer Success <br><sub>🏢 London • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | VP, EMEA South <br><sub>🌐 Remote - Home Office (France) • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Head of Agentic Solutions <br><sub>🏢 London • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Programme Manager (Trade)  <br><sub>🏢 Moorgate London • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Account Executive (Europe) <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Deployment Lead, Alliances, EMEA <br><sub>🏢 Europe, Middle East, and Africa • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Solutions Consultant (French-speaking) <br><sub>🏢 London, England • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Data Engineer <br><sub>🏢 Bucharest • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Move to New Zealand - Product Strategist <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Android Software Engineer <br><sub>🌐 Remote - Paris, Île-de-France, Fran • EMEA</sub> |  | 23h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Customer Success Manager <br><sub>🏢 Madrid, Spain - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Mechanical Technician – Maritime / USV <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | SDR Team Lead <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Treasury Analyst <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Principal GTM Recruiter <br><sub>🏢 London Hybrid - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Data Analyst - Treasury <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Research Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Global Service Specialist - Semicondu... <br><sub>🏢 Munich HQ • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Talent Partner (Commercial) <br><sub>🏢 London - Hybrid - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Operational Risk Associate <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Tech Lead - Android <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Customer Success Manager  <br><sub>🏢 London, England - Hybrid - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Sales Development Representative, Ibe... <br><sub>🌐 Remote - EMEA • EMEA</sub> | $80k–$120k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Commercial Counsel — AI Hardware <br><sub>🏢 Hybrid/Remote - Europe (incl. UK) - • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | B2B Account Manager  <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Indirect Tax Manager <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Forward Deployed Strategist, EMEA <br><sub>🏢 London, England • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior Legal Business Development & M... <br><sub>🌐 Remote - London, England, United Ki • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Systems Security Analyst (18m FTC) <br><sub>🏢 United Kingdom, Liverpool • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Social Sharks: Social Acceleration (E... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Social Sharks: Content Creator (In-Fr... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | System Engineering Manager, Commercial <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | LAN Deployment Engineer <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Lead Officiating Manager – Norway (SAOT) <br><sub>🏢 Remote - Norway - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Director, Data Engineering <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Lab Manager - Zurich <br><sub>🏢 Europe: Switzerland • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Business Enablement Specialist - Cumb... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Implementation Specialist - Quadient/... <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Head of Marketing - Middle East <br><sub>🏢 Dubai, United Arab Emirates • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Implementation Specialist - Quadient,... <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Curriculum Manager - Software Enginee... <br><sub>🏢 Belgium; Portugal; United Kingdom;  • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Curriculum Manager - Microsoft Power ... <br><sub>🏢 Belgium; Portugal; United Kingdom;  • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Graduate Sales Development Representa... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Learning and Development Business Par... <br><sub>🏢 London, United Kingdom; Remote, Uni • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Flight Test Engineer  <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Flight Test Pilot G3 <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Flight Test Engineer <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Accountant, EMEA <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Director of Accounting, EMEA <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Event Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Growth Operations Manager <br><sub>🏢 London, England • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Equity L/S Client & Growth Intern <br><sub>🏢 London UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Data Engineering Manager, Finance <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Lead Product Designer, London, UK <br><sub>🏢 UK - HQ - London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Founding Account Executive, SME & Gro... <br><sub>🏢 Barcelona, Catalonia, Spain • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior Account Manager (Acquiring) <br><sub>🏢 Limassol • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Electrical Systems Engineer – Maritim... <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Production Technician – Maritime / USV <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Mobile Campervan Technician – London,... <br><sub>🏢 Manchester • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Remote Sales Development Representati... <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Senior Account Executive, Venture Cap... <br><sub>🏢 United Kingdom • EMEA</sub> | $300k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Sales Engineer <br><sub>🏢 EMEA - Israel • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Regional Sales Manager <br><sub>🏢 EMEA - Israel • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | GTM Team Lead (SMB) <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Agentic Finance Manager <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | GTM Manager (SMB) <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Account Executive <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Product Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Data Engineer <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior Design Engineer  <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Technical Interviewer (Node.js... <br><sub>🌐 Remote - Europe (remote) • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Pharmacien (contrat freelance) 🇫🇷 <br><sub>🌐 Remote - France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Sr Customer Solution Engineer, Workda... <br><sub>🏢 London, Greater London, England, Un • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Marketplace Operations Manager <br><sub>🏢 London, England, United Kingdom • EMEA</sub> | $65k–$84k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Solutions Architect I, Pre-Sales <br><sub>🌐 Remote - Italy • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Infrastructure Security Engineer - Ca... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Infrastructure Security Engineer - UK <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Infrastructure Security Engineer - Au... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Account Executive, Compute Partnerships <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | HSO International - Forward Deployed ... <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Data Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Customer Success Manager - Employer <br><sub>🌐 Remote - Europe * • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | People Systems Specialist (12 Month, ... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Data Analyst <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Marketing Executive <br><sub>🏢 Dubai • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Junior Brand Designer, UK <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Accounts Payable Specialist <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Engineering Manager - AI Product <br><sub>🏢 Yerevan, Armenia, Armenia - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Head of Product <br><sub>🌐 Remote - Cologne, North Rhine-Westp • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Senior Channel Account Executive - Cl... <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Project Manager SAP (m/w/d) <br><sub>🏢 Munich, Bavaria, Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | SRE Lead <br><sub>🏢 Abu Dhabi, Abu Dhabi, United Arab E • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Product Data Analyst <br><sub>🌐 Remote - Barcelona - Cataluña • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Computational Aerodynamics Engineer <br><sub>🏢 Munich • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior FP&A Analyst <br><sub>🏢 Zilch UK - Hybrid • EMEA</sub> | $539k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Enterprise SDR <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Partner & Account Manager <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Partnerships Lead, EU <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Technical Programme Manager - London <br><sub>🏢 United Kingdom, London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Automation Engineer, Device Farms <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior Product Manager - Data <br><sub>🌐 Remote - Europe Time Zones • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Staff Marketing Events Manager <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Staff Forward Deployed Engineer <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Forward Deployed Engineer II <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Services Sales Lead UK (f/m/d) <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | SAP Senior Consultant/Manager (f/m/d) <br><sub>🌐 Remote - UK • EMEA</sub> | $83k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | EMEA Product Marketing Manager, ChatGPT <br><sub>🏢 Paris, France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | HR People Ops EMEA (DACH / Nordics) <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Product Specialist - 12 month FTC <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $61k–$76k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Finance Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | People Partner - GTM <br><sub>🏢 London (Shoreditch) • EMEA</sub> | $65k–$91k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Senior Product Marketing Executive <br><sub>🏢 London - Commercial - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Product Marketing Senior Lead <br><sub>🏢 London - Commercial - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Technical Sales Enablement Manager <br><sub>🏢 United Kingdom - London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Associate Director – AI Transformation  <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Marketing Intern (Demand Generation) ... <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Account Executive, Emerging, UK&I <br><sub>🏢 Leeds, UK • EMEA</sub> | $1000k+/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Graphics journalist, Visual and Data ... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Tax Senior Associate <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Senior Software Engineer (Backend): S... <br><sub>🏢 Europe - Hybrid • EMEA</sub> | $157k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Atamis - Senior Account Manager <br><sub>🏢 Cardiff, Wales, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Office Experience Coordinator - Distr... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $117k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Applied AI Architect, Beneficial Depl... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $214k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior Performance Marketing Manager <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Lead iOS Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Authorising Engineer <br><sub>🏢 Europe • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Sales Account Executive (Remote) <br><sub>🌐 Remote - Warsaw • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Lead Android Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Business Development Associate - Ital... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Principal Product Analyst <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Business Development Associate - Germ... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Global Account Manager - DACH <br><sub>🏢 Munich - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Head of Compliance Europe <br><sub>🏢 Limassol, Cyprus - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Talent Acquisition Director <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Software Engineer - Mobile iOS <br><sub>🌐 Remote - -REMOTE, BULGARIA- • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Software Engineer <br><sub>🌐 Remote - London, UK • EMEA</sub> | $84k–$188k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Atlassian Administrator II <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Global Trainee Program - Outperformer... <br><sub>🏢 UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Software Engineer Intern - Fullstack ... <br><sub>🏢 Milan, Milano, Italy - Hybrid • EMEA</sub> | $18k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Interim Senior Communications Manager... <br><sub>🌐 Remote - United Kingdom, Germany • EMEA</sub> | $138k–$162k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Creator Marketing Manager, UK <br><sub>🌐 Remote - Germany, United Kingdom • EMEA</sub> | $78k–$117k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | Senior Enterprise Account Executive <br><sub>🏢 Dubai, United Arab Emirates - Hybri • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Director of Data  <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Treasury Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░ | Legal & Compliance Counsel (M/F) <br><sub>🏢 United Kingdom (Remote or Hybrid, L • EMEA</sub> | $208k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░ | Senior Data Analyst <br><sub>🏢 Europe (remote) - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Application Programmer <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░░ | Data Analysis Analyst <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Senior AI Engineer 🇪🇺 <br><sub>🌐 Remote - France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior International Accountant <br><sub>🏢 France, Metropolitan - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Business Consultant – Life Sciences Q... <br><sub>🌐 Remote - Austria, Belgium, Bulgaria • EMEA</sub> | $68k–$103k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░░ | Senior Business Development Manager (... <br><sub>🏢 Ukraine • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░ | CX Engineer (Remote <br><sub>🏢 London • EMEA</sub> | $91k–$117k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░ | Algorithm Researcher <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░░░░░░ | Junior Employment Counsel <br><sub>🏢 Amsterdam, Noord-Holland, Netherlan • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░ | Senior iOS Engineer - Wealth & Issuing  <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| ░░░░░ | Senior Android Engineer - Wealth & Is... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Shift Technology | Engineering Manager <br><sub>🏢 France - Paris - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/01fedea989d36c57-engineering-manager-at-shift-technology?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_24a516cd0364fea0" alt="" height="16"> AMI | Lead Counsel, AI, Data & IP <br><sub>🏢 Paris, France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/9fa6d53005d70697-lead-counsel-ai-data-ip-at-ami?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> LeoVegas Mobile Gaming Gr | Frontend Engineering Manager <br><sub>🏢 Málaga, Andalusia, Spain - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/460f34d50bb08557-frontend-engineering-manager-at-leovegas-mobile-gaming-group?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=e7d23be489c54d89" alt="" height="16"> Blockstream | Technical Solutions Consultant (Pre-S... <br><sub>🏢 Zurich, Zurich, Switzerland • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c5bdfb0c05e10a93-technical-solutions-consultant-pre-sales-at-blockstream?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=b96831b03c5c53b4" alt="" height="16"> Monzo | Financial Crime Operations Manager, A... <br><sub>🌐 Remote - UK • EMEA</sub> | $62k–$78k/year | 2d | [Apply](https://wagey.gg/jobs/504f54a8201bf61e-financial-crime-operations-manager-anti-money-laundering-at-monzo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> gen-digital | Business Development Manager - Lead G... <br><sub>🌐 Remote - UK • EMEA</sub> | $52k–$520k/year | 2d | [Apply](https://wagey.gg/jobs/8c883909f7fec238-business-development-manager-lead-generation-at-gen-digital?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_c13027609123a4b9" alt="" height="16"> fullstory | Account Executive, Commercial <br><sub>🏢 London - Hybrid • EMEA</sub> | $84k–$110k/year | 2d | [Apply](https://wagey.gg/jobs/0b364d8f293d7b78-account-executive-commercial-at-fullstory?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_d76ff9e69fa17ddd" alt="" height="16"> fundingcircle | Engineering Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/46d018b8f2c4fba1-engineering-manager-at-fundingcircle?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Decima International | Project Coordinator <br><sub>🏢 Riyadh, Riyadh, Saudi Arabia • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1762143dc4d42508-project-coordinator-at-decima-international?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=97dc284cf580da5e" alt="" height="16"> Tide | Staff IT Platform Architect <br><sub>🌐 Remote - Lithuania • EMEA</sub> | $67k–$94k/year | 2d | [Apply](https://wagey.gg/jobs/ea7dcdd4b4adc103-staff-it-platform-architect-at-tide?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_7436a3297892a494" alt="" height="16"> Parallel | Software Engineer, AI Systems (early ... <br><sub>🌐 Remote - Paris, Ile-de-France, Fran • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/3eed74533a1c74ee-software-engineer-ai-systems-early-career-at-parallel?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Mend.io | AI Engineer <br><sub>🌐 Remote - Poland • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/73f0d9861a494bdf-ai-engineer-at-mend-io?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_820f9784cc3d6b09" alt="" height="16"> MACH10 | Service Operations Lead <br><sub>🌐 Remote - Johannesburg, Gauteng, Sou • EMEA</sub> | $19k–$26k/year | 2d | [Apply](https://wagey.gg/jobs/8f7d7af9862c0897-service-operations-lead-at-mach10?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Octopus Legacy | Front-end Software Engineer <br><sub>🏢 Bristol • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/48d43a2e9285ac18-front-end-software-engineer-at-octopus-legacy?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> E2B | Product Engineer - Backend Developer <br><sub>🏢 European Union • EMEA</sub> | $86k–$130k/year | 2d | [Apply](https://wagey.gg/jobs/ad130ebb158f5856-product-engineer-backend-developer-at-e2b?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> E2B | Platform Engineer <br><sub>🏢 European Union • EMEA</sub> | $7k–$13k/year | 2d | [Apply](https://wagey.gg/jobs/7d02513906018807-platform-engineer-at-e2b?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> mytos | Senior Mechanical Engineer (Reliabili... <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/384e81cf42935c6c-senior-mechanical-engineer-reliability-and-scale-at-mytos?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> monday.com | Enterprise Account Executive - UAE <br><sub>🏢 Tel Aviv • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/bcc56b7a7c5b8720-enterprise-account-executive-uae-at-monday-com?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=289ffeb2a745ccf5" alt="" height="16"> Genesis | Software Engineer — Core Infrastructu... <br><sub>🌐 Remote - Paris, Paris, France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ba1b4db1f1a6ce9d-software-engineer-core-infrastructure-operations-platform-paris-france-at-genesi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=06a311b9097555ff" alt="" height="16"> Moss | Head of Tax & Accounting (f/m/d) <br><sub>🏢 Berlin, Berlin, Germany • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/182c26764b6a8122-head-of-tax-accounting-f-m-d-at-moss?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> WPP Media | Manager, Data Engineer, Global Client... <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/30575bf4420acaf1-manager-data-engineer-global-client-solutions-at-wpp-media?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=57f75fc69f649d4f" alt="" height="16"> Lingaro | Azure Data Engineer with Databricks <br><sub>🏢 Poland • EMEA</sub> | $42k/year | 2d | [Apply](https://wagey.gg/jobs/b3599ad14b47f70e-azure-data-engineer-with-databricks-at-lingaro?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_42524c598dce296a" alt="" height="16"> gigs | Legal Counsel, Telecom <br><sub>🌐 Remote - France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e824ab2ebe4fcc78-legal-counsel-telecom-at-gigs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=7f2c794690fe7566" alt="" height="16"> Tillo | Legal Counsel <br><sub>🏢 Brighton & Hove, East Sussex, Unite • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/6b6afbbafb4ee920-legal-counsel-at-tillo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> M-KOPA | Retail Field Auditor <br><sub>🏢 Lagos, Lagos, Nigeria • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ebc96762fbc37f6f-retail-field-auditor-at-m-kopa?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=55a0faa4b45a4a4a" alt="" height="16"> Modulr | Account Manager <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2b15a364a041e4b8-account-manager-at-modulr?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_42524c598dce296a" alt="" height="16"> Gigs | Senior Engineering Manager (Connect) <br><sub>🌐 Remote - Berlin, Berlin, Germany • EMEA</sub> | $146k–$178k/year | 2d | [Apply](https://wagey.gg/jobs/0bcffe63b0225f64-senior-engineering-manager-connect-at-gigs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=9d15030baa03875c" alt="" height="16"> Affirm | Internal Controls Specialist II <br><sub>🌐 Remote - Poland • EMEA</sub> | $16k–$24k/year | 2d | [Apply](https://wagey.gg/jobs/d2499991f2cd3f37-internal-controls-specialist-ii-at-affirm?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_691038d0dc2e4547" alt="" height="16"> conveo | Senior Product Designer (Information ... <br><sub>🌐 Remote - London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/34a7361a4315850e-senior-product-designer-information-design-at-conveo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=a1ef5fad6301404a" alt="" height="16"> Clera | Sales Intern, Italian <br><sub>🌐 Remote - Europe • EMEA</sub> | $311k–$337k/year | 2d | [Apply](https://wagey.gg/jobs/8f6af2114cad6a20-sales-intern-italian-at-clera?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Florence Healthcare - EU | Business Development Representative, ... <br><sub>🏢 Belgrade, Serbia • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2e5f30819d43e746-business-development-representative-europe-at-florence-healthcare-eu?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=212e47a3c014c985" alt="" height="16"> Testlio | Test a Streaming Platform in France <br><sub>🌐 Remote - France • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3dd6f9f87c3cb9b6-test-a-streaming-platform-in-france-at-testlio?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> capital.com | Senior Java Engineer <br><sub>🏢 Limassol, Cyprus - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/fd0087497530e464-senior-java-engineer-at-capital-com?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Pendo | Customer Engineer (Pre & Post Sales) <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b10df7d1e1311c4b-customer-engineer-pre-post-sales-at-pendo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_c47207adf18c756c" alt="" height="16"> Hoxhunt | GTM, AI Engineer <br><sub>🏢 Helsinki, Uusimaa, Finland - Hybrid • EMEA</sub> | $78k–$91k/year | 3d | [Apply](https://wagey.gg/jobs/84a7ca206c1507cf-gtm-ai-engineer-at-hoxhunt?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_c7c9c20d5a612942" alt="" height="16"> verint | Workday Systems Administrator <br><sub>🏢 United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cfc0e32dfb300ba6-workday-systems-administrator-at-verint?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_c7c9c20d5a612942" alt="" height="16"> verint | Senior Manager, Inside Sales EMEA <br><sub>🏢 Netherlands • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cdbd08234cc37a05-senior-manager-inside-sales-emea-at-verint?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_c7c9c20d5a612942" alt="" height="16"> verint | Senior Manager, Inside Sales EMEA <br><sub>🏢 Sweden • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9626b094cc147e2d-senior-manager-inside-sales-emea-at-verint?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_f410ad6dbb9902ec" alt="" height="16"> velocity | Senior Product Manager - Payments & S... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/35787d497a2a713c-senior-product-manager-payments-settlement-at-velocity?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_694a92362b6806da" alt="" height="16"> searchapi | AI Loop Engineer <br><sub>🌐 Remote - Lithuania • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e422816775a98dcf-ai-loop-engineer-at-searchapi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_694a92362b6806da" alt="" height="16"> searchapi | Reverse Engineer <br><sub>🌐 Remote - Lithuania • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/f4e125fb8a94ac74-reverse-engineer-at-searchapi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_694a92362b6806da" alt="" height="16"> searchapi | AI Search Engineer <br><sub>🏢 Remote - Lithuania - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3499b53b53c6c5e9-ai-search-engineer-at-searchapi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_694a92362b6806da" alt="" height="16"> searchapi | Captcha Solver Engineer <br><sub>🌐 Remote - Lithuania • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3b778fad4886bd4b-captcha-solver-engineer-at-searchapi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ccdd84c257a7ce81" alt="" height="16"> lyzr | Partner Manager, Global Consulting – ... <br><sub>🏢 UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/52d092a627413d42-partner-manager-global-consulting-gsi-partners-uk-at-lyzr?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Marketing Demand Generation Specialist <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/60c2e7a7a6e865c5-marketing-demand-generation-specialist-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Head of End User Services  <br><sub>🏢 IRIS United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/7041b4d81f614d63-head-of-end-user-services-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Staff Software Engineer - Quality Ena... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/8ed874e3d2732a67-staff-software-engineer-quality-enablement-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Lead IT Applications Software Enginee... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/453f14d3472498c6-lead-it-applications-software-engineer-netsuite-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Senior Account Development Executive <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cd7c496cc42d3773-senior-account-development-executive-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Senior Marketing Campaign Executive <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2d39682aa4245cda-senior-marketing-campaign-executive-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | B2B Campaign Manager <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e2b682f5ace45d91-b2b-campaign-manager-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> irissoftwaregroup | Senior Implementation Consultant <br><sub>🏢 IRIS United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/42e27d85c8497103-senior-implementation-consultant-at-irissoftwaregroup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ede4bba0032d3fc4" alt="" height="16"> inshur | Claims Technician <br><sub>🌐 Remote - UK Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c09920b17b6cf7e2-claims-technician-at-inshur?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=0d6f7d4cbf5d538f" alt="" height="16"> i6 | Finance Assistant <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/537b9018e70dac7b-finance-assistant-at-i6?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_4abec2e775267b3c" alt="" height="16"> hercules | Technical Customer Support Engineer, UK <br><sub>🌐 Remote - UK • EMEA</sub> | $75k–$150k/year | 3d | [Apply](https://wagey.gg/jobs/05b2707fdb79ebe1-technical-customer-support-engineer-uk-at-hercules?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> compute-desk | Senior Platform Engineer <br><sub>🏢 London office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/193a80b231335d66-senior-platform-engineer-at-compute-desk?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> compute-desk | GPU Infra Engineer <br><sub>🏢 London office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e7e9eaf76204bf0b-gpu-infra-engineer-at-compute-desk?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Global Detection & Response Lead <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/0353b48d3686df7e-global-detection-response-lead-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Sr. Manager, Engineering Operations <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/89bf32338347e799-sr-manager-engineering-operations-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Account Executive - UK & Ireland Terr... <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b58fdb2c3ddaf6e0-account-executive-uk-ireland-territories-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Global Product Security Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/a3d0e287f8b9ab29-global-product-security-engineer-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Sr Account Executive <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cdd1617559d69c97-sr-account-executive-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Global Application Security Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/37d9c8904148bbab-global-application-security-engineer-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Security GRC Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9ede51f9409b4306-security-grc-engineer-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_45965e0a0e5ad29e" alt="" height="16"> cloudbees | Account Executive - German Speaking <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/6fa62144f12d1fca-account-executive-german-speaking-at-cloudbees?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_aa73336db910df5f" alt="" height="16"> bsteuern | Sales & Tax Specialist (remote) – Ste... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/83f1a002df590e71-sales-tax-specialist-remote-steuerberatung-neu-gedacht-m-w-d-at-bsteuern?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_aa73336db910df5f" alt="" height="16"> bsteuern | Initiativbewerbung <br><sub>🏢 Remote (Germany) - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/84ac114ba788b75f-initiativbewerbung-at-bsteuern?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_aa73336db910df5f" alt="" height="16"> bsteuern | KI-Steuerfachangestellte/r <br><sub>🏢 Remote (Germany) - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/a37d6f21071923d0-ki-steuerfachangestellte-r-at-bsteuern?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_aa73336db910df5f" alt="" height="16"> bsteuern | KI-Steuerberater/in <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c1b5eeae39f9901e-ki-steuerberater-in-at-bsteuern?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Computational Scientist, Biologics <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/1287968dc9651bf9-computational-scientist-biologics-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Product Manager, Boltz Lab & API <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/4193f518cdb31709-product-manager-boltz-lab-api-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Machine Learning Researcher <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/66ae88e8a9d217b3-machine-learning-researcher-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Senior Scientist, Cheminformatics <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/6f154a82a135f5ae-senior-scientist-cheminformatics-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Senior Scientist, Biologics <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/6c8f23aafd2807ac-senior-scientist-biologics-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Software Engineer, Core Infrastructure <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/7030da40c2bafae7-software-engineer-core-infrastructure-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Product Designer, Boltz Lab <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/277af655b438632e-product-designer-boltz-lab-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Senior Scientist, Small Molecule <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/edab174fabb78adc-senior-scientist-small-molecule-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Software Engineer, Security <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/83f5bda143b85300-software-engineer-security-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_e1cbc11682988a5a" alt="" height="16"> boltz | Research Engineer, Machine Learning <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/6ab51c03f65e0270-research-engineer-machine-learning-at-boltz?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_d6559c1bbf0924f3" alt="" height="16"> bondora | CRM Manager <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b8dd7e079abc7689-crm-manager-at-bondora?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_867ccc504febc6f1" alt="" height="16"> airspeed | Product Designer <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ac4239fd7869857e-product-designer-at-airspeed?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Recruiter <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/60a9c25a7aa3e159-recruiter-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Head of Legal <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/080e56770a2bbeb3-head-of-legal-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Member of Technical Staff, Platform <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c4411fb738eca293-member-of-technical-staff-platform-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Member of Technical Staff, AI  <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/03108a5d21cc04ff-member-of-technical-staff-ai-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Forward Deployed Engineer <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/fba814adfb913d39-forward-deployed-engineer-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_bdb9f0ac7c7b9245" alt="" height="16"> agon | Finance Operations <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/78a7ad09de65295c-finance-operations-at-agon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Sotheby's | Finance Analyst <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/935e4d800ae5e09a-finance-analyst-at-sotheby-s?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Sotheby's | Manager, Partnerships & Venues, Europe <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/0d879b33e1163107-manager-partnerships-venues-europe-at-sotheby-s?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Sotheby's | Associate Specialist <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/79b57030980f98ed-associate-specialist-at-sotheby-s?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_32ae80e9a43827af" alt="" height="16"> Showpad | Account Executive Mid Market <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c7a299aecaf11b51-account-executive-mid-market-at-showpad?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Modo Energy | Compliance Manager - Benchmarks <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/57ee3fb85d8f701e-compliance-manager-benchmarks-at-modo-energy?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_575ca3c22532c851" alt="" height="16"> Mirakl | Solution Engineer, EMEA <br><sub>🏢 Paris, France • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/86b1955d8e8b4430-solution-engineer-emea-at-mirakl?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_575ca3c22532c851" alt="" height="16"> Mirakl | Solution Engineer, EMEA <br><sub>🏢 München, Bavaria, Germany • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cbaa296ab380cf8b-solution-engineer-emea-at-mirakl?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Huntress Labs | Partner Success Manager <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $1072k/year | 3d | [Apply](https://wagey.gg/jobs/131f1805fdde3ae8-partner-success-manager-at-huntress-labs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Huntress Labs | Security Operations Analyst <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $1072k/year | 3d | [Apply](https://wagey.gg/jobs/2b04d4ef8198f210-security-operations-analyst-at-huntress-labs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Huntress Labs | Principal Security Operations Analyst <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $1072k/year | 3d | [Apply](https://wagey.gg/jobs/17d651815edad8b5-principal-security-operations-analyst-at-huntress-labs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Huntress Labs | Distributor Channel Manager <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $1072k/year | 3d | [Apply](https://wagey.gg/jobs/564797a1347d7de2-distributor-channel-manager-at-huntress-labs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Huntress Labs | Community Lead <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $1072k/year | 3d | [Apply](https://wagey.gg/jobs/51d55e5dbad80736-community-lead-at-huntress-labs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Human Rights Watch | Crisis, Conflict and Arms Division In... <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/4af4a7edac429639-crisis-conflict-and-arms-division-intern-at-human-rights-watch?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=c5958c715dc2102b" alt="" height="16"> Hearst | Lead Digital Analyst (12 Month FTC) <br><sub>🏢 LONDON, Greater London, United King • EMEA</sub> | $71k–$84k/year | 3d | [Apply](https://wagey.gg/jobs/a844c073d8b10265-lead-digital-analyst-12-month-ftc-at-hearst?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=c5958c715dc2102b" alt="" height="16"> Hearst | Digital Analyst <br><sub>🏢 LONDON, Greater London, United King • EMEA</sub> | $45k–$58k/year | 3d | [Apply](https://wagey.gg/jobs/055c7b14dd207bc0-digital-analyst-at-hearst?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_b1fb57bee755e3a8" alt="" height="16"> HERE | Customer Solutions Engineer - Security <br><sub>🏢 London Hybrid - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/90ff1a438276404a-customer-solutions-engineer-security-at-here?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_332673439837a204" alt="" height="16"> Develocity | Senior Product Manager <br><sub>🏢 Europe - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2e2288b49c0bc05f-senior-product-manager-at-develocity?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Global Fishing Watch RFP | Request for Proposal (RFP) - Technica... <br><sub>🌐 Remote - Europe * • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/539ce940fb84b594-request-for-proposal-rfp-technical-project-manager-at-global-fishing-watch-rfp?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Gibson Dunn | Senior Business Development Coordinat... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cf1b3891b1e4bc8f-senior-business-development-coordinator-private-capital-private-equity-at-gibson?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Gibson Dunn | Payroll and Benefits Specialist <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/a8c278acd0d7b183-payroll-and-benefits-specialist-at-gibson-dunn?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_0bfd8008917ede90" alt="" height="16"> Fospha | Product Marketing Lead <br><sub>🏢 London, UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/72a604ccc1aa7e0a-product-marketing-lead-at-fospha?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Sir Samuel Brittan Fellowship <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b9c53a66fa72bb0c-sir-samuel-brittan-fellowship-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Project Management Executive <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/d4fd4e2e045e4a35-project-management-executive-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Digital Workplace Engineer <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/cacab746c90ff7ed-digital-workplace-engineer-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Commercial Enablement Manager - 12 Mo... <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ff2b4eadf1cd9bc8-commercial-enablement-manager-12-month-ftc-parental-cover-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Client Relationship Manager <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3c8733ace23dd57e-client-relationship-manager-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Customer Success Partner <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/446edf336c106ec8-customer-success-partner-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Advertising Client Services Intern (1... <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/8c2fadce022e0004-advertising-client-services-intern-12-months-at-financial-times?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=ed5ed617553af3ce" alt="" height="16"> FeverUp | Global Payroll & Benefits Lead <br><sub>🏢 Madrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3b75a3929214c0b4-global-payroll-benefits-lead-at-feverup?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Technology Part | Administrative Assistant <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/87ab746b9dc7e500-administrative-assistant-at-financial-technology-partners?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Fanatics Commerce | Systems Support Analyst I <br><sub>🏢 Manchester, England, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/079839c6427746a0-systems-support-analyst-i-at-fanatics-commerce?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Fanatics Commerce | Casual Sales Assistant - PSG Store, L... <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/84c22162ebc62e94-casual-sales-assistant-psg-store-london-at-fanatics-commerce?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Fanatics Commerce | Casual Retail Assistant - Barnsley FC... <br><sub>🏢 Barnsley, England, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/8cdae4f6d1c7ac95-casual-retail-assistant-barnsley-fc-team-store-at-fanatics-commerce?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=fed6c0b1015ec284" alt="" height="16"> Everway | VP, Product <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2910b40ff86b0d67-vp-product-at-everway?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_529c5305f19bd15c" alt="" height="16"> Engelhart | Application Support Intern (software ... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/4aa1a2e3f4764489-application-support-intern-software-engineering-sandwich-placement-year-at-engel?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ded9c87f0d8460b6" alt="" height="16"> Emplifi | Business Development Representative - UK <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/71aff3c283c5e822-business-development-representative-uk-at-emplifi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ded9c87f0d8460b6" alt="" height="16"> Emplifi | Business Development Representative -... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2628506a1e127b49-business-development-representative-emea-at-emplifi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ded9c87f0d8460b6" alt="" height="16"> Emplifi | Account Manager - DACH <br><sub>🏢 London / Munich / Prague • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/92bcaa43b7ee6b13-account-manager-dach-at-emplifi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ded9c87f0d8460b6" alt="" height="16"> Emplifi | Account Executive - Southern Europe <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3bb6f320baa92323-account-executive-southern-europe-at-emplifi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ded9c87f0d8460b6" alt="" height="16"> Emplifi | Account Executive - Nordics <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/49408e2597f174d7-account-executive-nordics-at-emplifi?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Echodyne Corp | Solutions Engineer - UAE <br><sub>🏢 Abu Dhabi • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/5c758f7cbc4af86a-solutions-engineer-uae-at-echodyne-corp?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Echodyne Corp | Regional Sales Manager - UAE <br><sub>🏢 Abu Dhabi • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b08f6021fc4e904f-regional-sales-manager-uae-at-echodyne-corp?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Duetto Research | Senior Finance Engineer, FP&A <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/bd5bfe932de0aef1-senior-finance-engineer-fp-a-at-duetto-research?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_86ed3db0eb9f759b" alt="" height="16"> Dragos | OT Security Analyst (UK) <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $58k/year | 3d | [Apply](https://wagey.gg/jobs/1a0ba880be60b025-ot-security-analyst-uk-at-dragos?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_86ed3db0eb9f759b" alt="" height="16"> Dragos | Associate Principal Consultant - ICS/... <br><sub>🌐 Remote - United Kingdom • EMEA</sub> | $110k/year | 3d | [Apply](https://wagey.gg/jobs/a9df91c2e704df59-associate-principal-consultant-ics-ot-cybersecurity-at-dragos?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Staff Machine Learning Engineer <br><sub>🏢 London, United Kingdom - Deliveroo  • EMEA</sub> | $144k/year | 3d | [Apply](https://wagey.gg/jobs/3546ff5042be04d0-staff-machine-learning-engineer-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Senior Data Scientist - Experimentation <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/5a785efde0d3c77e-senior-data-scientist-experimentation-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Senior DashOS Sales Manager <br><sub>🏢 Bristol, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ea1bf4d43c7f46f6-senior-dashos-sales-manager-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | New Partner Experience Advisor - Mand... <br><sub>🏢 Manchester, United Kingdom • EMEA</sub> | $36k/year | 3d | [Apply](https://wagey.gg/jobs/9086c54097b5edad-new-partner-experience-advisor-mandarin-speaking-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Growth Strategy & Operations Manager,... <br><sub>🏢 London, United Kingdom - Deliveroo  • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/0926e2f22e59b17e-growth-strategy-operations-manager-new-verticals-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Associate Counsel, Commercial <br><sub>🌐 Remote - Edinburgh, United Kingdom; • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b74c930760dca862-associate-counsel-commercial-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Decima International | QA/QC Manager <br><sub>🏢 Dubai, United Arab Emirates • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/42760701dae97da4-qa-qc-manager-at-decima-international?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Decima International | Cost Control Manager - UAE <br><sub>🏢 Dubai, United Arab Emirates • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/03d633a306a4986c-cost-control-manager-uae-at-decima-international?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Convene Hospitality Group | Event Manager  <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/a93813822cad5e36-event-manager-at-convene-hospitality-group?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Constellr GmbH | Managing Director - Greece <br><sub>🌐 Remote - Greece \| Remote (Greece-b • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/5cea4396693042bb-managing-director-greece-at-constellr-gmbh?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Constellr GmbH | Head of EU Institutional Relations (M... <br><sub>🌐 Remote - Belgium • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2752fa6a48336a49-head-of-eu-institutional-relations-managing-director-belgium-at-constellr-gmbh?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Constellr GmbH | Government & Strategic Partnerships L... <br><sub>🌐 Remote - Poland • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/427850cb33ce29fa-government-strategic-partnerships-lead-poland-at-constellr-gmbh?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=4a55bf2c6628bd21" alt="" height="16"> Commvault | Marketing Manager (UKI) <br><sub>🏢 London, England, United Kingdom - H • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/0bf52be766dc2a92-marketing-manager-uki-at-commvault?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=a641ff223cb869fb" alt="" height="16"> Carta | Inbound KYC Analyst <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/0deb3869969d52c9-inbound-kyc-analyst-at-carta?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_4ae9b8161d0a4165" alt="" height="16"> Calif | Security Engineer, Penetration Testin... <br><sub>🌐 Remote - Europe • EMEA</sub> | $97k–$216k/year | 3d | [Apply](https://wagey.gg/jobs/df24718640bcc585-security-engineer-penetration-testing-europe-at-calif?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_076095f3e65f97b5" alt="" height="16"> Buynomics | (Senior)Enterprise Account Executive ... <br><sub>🏢 UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/f33f02b30de7efaf-senior-enterprise-account-executive-m-f-d-at-buynomics?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Butternut Box | CRM Manager  <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e3f941e08a70dd44-crm-manager-at-butternut-box?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Bright Network | Account Director <br><sub>🏢 Bright Network - London HQ (with hy • EMEA</sub> | $135k/year | 3d | [Apply](https://wagey.gg/jobs/42dbaa2749718ed3-account-director-at-bright-network?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Brandtech+ | Senior Global Resource Manager <br><sub>🌐 Remote - Johannesburg, South Africa • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b46b198593ed0fa6-senior-global-resource-manager-at-brandtech?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_d41e1da4bac93871" alt="" height="16"> Brainlabs | Manager, Paid Search  <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/8b1e770172e9fa98-manager-paid-search-at-brainlabs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_d41e1da4bac93871" alt="" height="16"> Brainlabs | Dev Ops Engineer <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/06d8b4d65933e105-dev-ops-engineer-at-brainlabs?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_3f8fad5d3f9cc9a5" alt="" height="16"> Box | Senior Employment Counsel I <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/945fcc0b93f29376-senior-employment-counsel-i-at-box?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_3f8fad5d3f9cc9a5" alt="" height="16"> Box | Sales Operations Manager <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/a1e7003e3d71f78d-sales-operations-manager-at-box?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_3f8fad5d3f9cc9a5" alt="" height="16"> Box | Mid Market Account Executive, Spanish... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e41451dcd0038ef9-mid-market-account-executive-spanish-speaker-at-box?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Blenheim Chalcot | Product Marketing Lead <br><sub>🏢 London, UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/d9e990d5a895ecc6-product-marketing-lead-at-blenheim-chalcot?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Banyan Software | Atamis - Head of Professional Services <br><sub>🏢 Cardiff, Wales, United Kingdom • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/e65e69642dd4f6ea-atamis-head-of-professional-services-at-banyan-software?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=805757c5974a7127" alt="" height="16"> Axon | Strategic Account Executive, Defence ... <br><sub>🌐 Remote - Norway-Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2c5e856bfe2b5d45-strategic-account-executive-defence-nordics-baltics-at-axon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Appian Corporation | Chief Field Evangelist <br><sub>🏢 London, United Kingdom • EMEA</sub> | $129k/year | 3d | [Apply](https://wagey.gg/jobs/df8ccb080e7b3c29-chief-field-evangelist-at-appian-corporation?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Aircall.io, Inc. | Partner Manager Nordics <br><sub>🏢 London Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2b6af27ec64264c5-partner-manager-nordics-at-aircall-io-inc?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Aircall.io, Inc. | Partner Growth & Development Manager ... <br><sub>🏢 Paris Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/50895798fa3af440-partner-growth-development-manager-emea-at-aircall-io-inc?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Aircall.io, Inc. | Partner Growth & Development Manager ... <br><sub>🏢 Berlin Office • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ce16f0abe4db0703-partner-growth-development-manager-emea-at-aircall-io-inc?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=98ac6b4b086b5a2f" alt="" height="16"> Bridge | Blockchain Security Engineer, Bridge <br><sub>🏢 Luxembourg, LU • EMEA</sub> | $112k–$168k/year | 3d | [Apply](https://wagey.gg/jobs/5a7ed9d438b511da-blockchain-security-engineer-bridge-at-bridge?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> alimentiv-2 | Project Manager <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/02024ffe255fef44-project-manager-at-alimentiv-2?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> NebiusBack ButtonSearch I | HR Operations Specialist <br><sub>🏢 EMEA</sub> | $52k/year | 3d | [Apply](https://wagey.gg/jobs/81e76139a2e2d5ee-hr-operations-specialist-at-nebiusback-buttonsearch-iconfilter-icon?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=4f52348666758bf1" alt="" height="16"> Wrike | Strategic Client Architect <br><sub>🌐 Remote - Czech Republic - Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/f426a79f21491ba4-strategic-client-architect-at-wrike?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=5ab1795867ce6c21" alt="" height="16"> Mistral | Product Manager, Deployment <br><sub>🌐 Remote - United Kingdom, France • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9a1a74dbc12b9e82-product-manager-deployment-at-mistral?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_529c5305f19bd15c" alt="" height="16"> Engelhart | Data Engineer Intern (sandwich placem... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9ece734986a5960b-data-engineer-intern-sandwich-placement-year-at-engelhart?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=ef233f39da6ce0ed" alt="" height="16"> Ebury | Client Portfolio Manager <br><sub>🏢 Dubai • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/b52d180eeed4b7c5-client-portfolio-manager-at-ebury?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=fe1704f586646f14" alt="" height="16"> Nebius | Financial Controller <br><sub>🏢 Finland • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/d40b691f9e03a50d-financial-controller-at-nebius?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=96916dd0d509b583" alt="" height="16"> OnHires | Customer Support Specialist (US Calli... <br><sub>🏢 Riga, Latvia., Latvia - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/16a2615b1a5d9e22-customer-support-specialist-us-calling-team-fintech-crypto-payments-at-onhires?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Augustus | Product Engineer <br><sub>🏢 Berlin, Berlin, Germany • EMEA</sub> | $76k–$108k/year | 3d | [Apply](https://wagey.gg/jobs/e3099e00ca2a8df8-product-engineer-at-augustus?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=556dcd26a54fb752" alt="" height="16"> Anthropic | Software Engineer, Business Technology <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $330k–$421k/year | 3d | [Apply](https://wagey.gg/jobs/102da05e5970a70c-software-engineer-business-technology-at-anthropic?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=556dcd26a54fb752" alt="" height="16"> Anthropic | Data Center Electrical Engineer <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/7271e6f1364466d9-data-center-electrical-engineer-at-anthropic?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> SumUp - A Better Way to G | Experienced Field Sales Consultant in... <br><sub>🏢 EMEA</sub> | $129k/year | 3d | [Apply](https://wagey.gg/jobs/027c29f5c48280cc-experienced-field-sales-consultant-in-blackpool-england-united-kingdom-at-sumup-?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> SumUp - A Better Way to G | Field Sales Territory Manager in Luxe... <br><sub>🌐 Remote - Luxembourg (field based, r • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/dd711a7c4bea0601-field-sales-territory-manager-in-luxembourg-luxembourg-luxembourg-at-sumup-a-bet?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Staff Software Engineer, Backend - Pr... <br><sub>🏢 London, United Kingdom - Deliveroo  • EMEA</sub> | $144k–$180k/year | 3d | [Apply](https://wagey.gg/jobs/acdcf3e6accb3494-staff-software-engineer-backend-product-engineering-at-deliveroo?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=439785d6eeb586cf" alt="" height="16"> HiddenLayer | Enterprise Account Director- UK <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3729ee11e5a102f5-enterprise-account-director-uk-at-hiddenlayer?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=e1903ca6289a75b3" alt="" height="16"> AssemblyAI | Forward Deployed Engineer, Onboarding <br><sub>🏢 London • EMEA</sub> | $1000k/year | 3d | [Apply](https://wagey.gg/jobs/9a883bbc6cd5882a-forward-deployed-engineer-onboarding-at-assemblyai?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=f8d689ee8221617c" alt="" height="16"> Chainguard | Senior Technical Support Engineer <br><sub>🌐 Remote - United Kingdom - Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/2fa9e58a2c07038a-senior-technical-support-engineer-at-chainguard?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=0253bb7160ca8658" alt="" height="16"> Airwallex | Senior Associate, Regulatory Reportin... <br><sub>🏢 Vilnius, Vilnius, Lithuania • EMEA</sub> | $52k/year | 3d | [Apply](https://wagey.gg/jobs/322fd20035014d8c-senior-associate-regulatory-reporting-operations-at-airwallex?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Catapult Sports | Product Manager <br><sub>🏢 London, UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/55f97ee83528f582-product-manager-at-catapult-sports?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_2684c4f19a3319ac" alt="" height="16"> Scott Logic | Lead Developer <br><sub>🌐 Remote - Newcastle • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c0a374dce251bf67-lead-developer-at-scott-logic?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=0253bb7160ca8658" alt="" height="16"> Airwallex | Growth Account Manager, SME & Growth <br><sub>🏢 Barcelona, Catalonia, Spain • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9c1f380bda8292a7-growth-account-manager-sme-growth-at-airwallex?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Sport Alliance GmbH | (Senior) Product Manager Payments – F... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ac9db4849e6ddf07-senior-product-manager-payments-finion-pay-m-f-d-at-sport-alliance-gmbh?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=5877e26c078d6409" alt="" height="16"> n8n | Customer Success Programs & Enablemen... <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/5729d742f52c6ed6-customer-success-programs-enablement-manager-at-n8n?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=346b81a32e7007ec" alt="" height="16"> H1 | RVP,  Strategic Pharma Sales (EMEA) <br><sub>🌐 Remote - UK Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/6bdde6bf509d455c-rvp-strategic-pharma-sales-emea-at-h1?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=5ab1795867ce6c21" alt="" height="16"> Mistral | Transfer Pricing Manager <br><sub>🏢 Paris, Ile-de-France, France • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/ce7b1b288642ead3-transfer-pricing-manager-at-mistral?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=44ac33897233ef38" alt="" height="16"> wetravel | Customer Support Representative (Week... <br><sub>🌐 Remote - Portugal • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/56bfad61925fc36f-customer-support-representative-weekend-coverage-sat-wed-portugal-remote-at-wetr?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=44ac33897233ef38" alt="" height="16"> wetravel | Customer Support Representative (Week... <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/946d0be62b7cad4f-customer-support-representative-weekend-coverage-sat-wed-spain-remote-at-wetrave?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_70d51e5c8d2fc499" alt="" height="16"> spaitial | Go-to-Market Lead (Enterprise AI) <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/183d4ab026297007-go-to-market-lead-enterprise-ai-at-spaitial?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=d1c82c3a0a6ee8c8" alt="" height="16"> runway-ml | Enterprise/Sr. Enterprise Account Exe... <br><sub>🌐 Remote • EMEA</sub> | $304k–$356k/year | 3d | [Apply](https://wagey.gg/jobs/5ed3e5808ef86a0d-enterprise-sr-enterprise-account-executive-london-at-runway-ml?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=d1c82c3a0a6ee8c8" alt="" height="16"> runway-ml | Business Development Representative, ... <br><sub>🌐 Remote • EMEA</sub> | $97k–$123k/year | 3d | [Apply](https://wagey.gg/jobs/84491637a38da212-business-development-representative-london-at-runway-ml?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=93939238f5427e2d" alt="" height="16"> ramp | Senior Motion Designer, Campaigns  <br><sub>🏢 London, UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/078ede303b8be952-senior-motion-designer-campaigns-at-ramp?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_12528705f343bc69" alt="" height="16"> gridwise | Senior Backend Software Engineer, Fle... <br><sub>🌐 Remote - Poland (Remote) • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/fb6127fe88119439-senior-backend-software-engineer-flex-worker-app-at-gridwise?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=eedb2b3575786329" alt="" height="16"> creatoriq | Instructional Designer, Customer Educ... <br><sub>🌐 Remote - London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/9a1e84669f416713-instructional-designer-customer-education-enablement-london-at-creatoriq?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> baseten | AI Inference Engineer <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/efc2d53cb1fbe806-ai-inference-engineer-at-baseten?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=e37d70e5121bac62" alt="" height="16"> Mapbox | Head of Sales, EMEA <br><sub>🏢 Mapbox UK - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/d64d9b3bce72bb1e-head-of-sales-emea-at-mapbox?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=6f82b7849f362c4f" alt="" height="16"> Abound | Graduate Talent Acquisition Partner –... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c106cf94e439ca67-graduate-talent-acquisition-partner-business-operations-at-abound?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=979278d4c74bfdf1" alt="" height="16"> Pindrop | Strategic Account Executive <br><sub>🌐 Remote - UK • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/eb3cdc60002a5f53-strategic-account-executive-at-pindrop?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=co_ec7c986f782afee0" alt="" height="16"> Behavox | Enterprise Account Manager <br><sub>🏢 Dubai - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/3285d25be8053eb6-enterprise-account-manager-at-behavox?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=02b881d645ba4241" alt="" height="16"> sonatype | Customer Success Manager - German Spe... <br><sub>🌐 Remote - UK - Remote • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/c93cdd7694af251f-customer-success-manager-german-speaking-at-sonatype?ref=github) |
-| <img src="https://wagey.gg/api/company-logo?id=20b639fc482d3c85" alt="" height="16"> magnetforensics | Training Operations Support Coordinator <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> | $39k–$56k/year | 3d | [Apply](https://wagey.gg/jobs/b73975ba2c8bfebf-training-operations-support-coordinator-at-magnetforensics?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Scale at GiveDirectly | Senior Manager,  Fraud Detection <br><sub>🌐 Remote - EMEA • EMEA</sub> | $115k/year | <1h | [Apply](https://wagey.gg/jobs/18886f22b79e262d-senior-manager-fraud-detection-at-scale-at-givedirectly?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_b5def330ab3713f5" alt="" height="16"> DATAPAO | Senior Data Engineer (Databricks) <br><sub>🌐 Remote - UK • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/073d09470ea0b111-senior-data-engineer-databricks-at-datapao?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=eea8f7c33dc2f64e" alt="" height="16"> Cognition | Central Policy Leader <br><sub>🏢 EU, UK • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/53d811035c7d16e6-central-policy-leader-at-cognition?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> PHENOGY AG | Senior Architect (Battery Energy Stor... <br><sub>🌐 Remote - Root, Lucerne, Switzerland • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/b0324382c6252ca8-senior-architect-battery-energy-storage-system-at-phenogy-ag?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> takealot.com | Engineering Manager (Fulfilment Mobile) <br><sub>🏢 South Africa - Hybrid • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/27cc165efe0ef82b-engineering-manager-fulfilment-mobile-at-takealot-com?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_e7d33bd99ad80776" alt="" height="16"> Apryse | Staff Backend Engineer (PHP) <br><sub>🏢 United Kingdom • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/587ce3cab250880d-staff-backend-engineer-php-at-apryse?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> WGSN | Senior Product Manager <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/64145ae1d637f8c1-senior-product-manager-at-wgsn?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Cambridge Aerospace | Senior Manager Supplier Quality Assur... <br><sub>🏢 Cambridge, Cambridgeshire, United K • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/7008d2e70c66087b-senior-manager-supplier-quality-assurance-at-cambridge-aerospace?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Octopus Energy Group | Data Protection Analyst (3 Month FTC) <br><sub>🏢 London (GB) • EMEA</sub> |  | <1h | [Apply](https://wagey.gg/jobs/47cfae87e9c836e3-data-protection-analyst-3-month-ftc-at-octopus-energy-group?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_a9b1487f64a04bff" alt="" height="16"> AVK | Senior Project Manager <br><sub>🏢 EMEA</sub> | $117k–$144k/year | <1h | [Apply](https://wagey.gg/jobs/8dac889bcc666f51-senior-project-manager-at-avk?ref=github) |
+| ░░░░░░░░ | Senior Fullstack Engineer, Membership <br><sub>🏢 Hybrid - Helsinki, Uusimaa - Hybrid • EMEA</sub> |  | <1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Content Operations <br><sub>🌐 Remote - Spain, Brazil, United King • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | HR BP <br><sub>🏢 Moscow, Moscow, Russia • EMEA</sub> |  | 1h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Account Executive (UK-based) <br><sub>🏢 London, UK • EMEA</sub> | $146k+/year | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Strategic Account Executive, Betting ... <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Engagement Manager - Strategic Accounts <br><sub>🏢 London • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Solutions Engineer Lead - EMEA  <br><sub>🏢 London • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Solutions Engineer - EMEA  <br><sub>🏢 London • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Customer Success Manager (EMEA) <br><sub>🏢 Barcelona • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Application Security Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Associate Project Manager (Remote) <br><sub>🌐 Remote - Europe * • EMEA</sub> | $60k–$70k/year | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Project Manager (f/m/d) <br><sub>🌐 Remote - London, England, United Ki • EMEA</sub> |  | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Manufacturing Operations Manager <br><sub>🌐 Remote - Ireland (Remote) • EMEA</sub> | $180k/year | 2h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | SDR UK <br><sub>🏢 Xapien London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | T-Ads Sr Manager, Regional Marketing <br><sub>🏢 London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Implementation Project Manager – Heal... <br><sub>🏢 UK – London - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Founding GTM Associate <br><sub>🏢 London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Pricing Specialist <br><sub>🏢 London • EMEA</sub> | $55k–$65k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Enterprise Account Executive - London  <br><sub>🌐 Remote - London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Data Analyst <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Partner Sales Manager GSI, MENA <br><sub>🏢 Dubai - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Partner Sales Manager NCP, KSA <br><sub>🏢 Dubai - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Influencer Marketing  Manager <br><sub>🌐 Remote - Ukraine \| Remote • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Field Account Executive \| Italian Ma... <br><sub>🌐 Remote - Italy - Full Remote • EMEA</sub> | $91k–$147k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Field Account Executive \| Italian Ma... <br><sub>🌐 Remote - Italy - Full Remote • EMEA</sub> | $91k–$147k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | UK Job Template <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Salesforce Platform Architect <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Salesforce Technical Architect <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Delivery Leader – Lead to Cash <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Business Applications Manager – Lead ... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Salesforce Solution Architect <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Solutions Engineer <br><sub>🏢 London • EMEA</sub> | $15k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Product Designer (100% Remote ... <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Founding CTO <br><sub>🏢 London • EMEA</sub> | $104k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Field Account Executive - Norwegian S... <br><sub>🌐 Remote - Amsterdam • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Revenue Enablement Training Sp... <br><sub>🏢 United Kingdom • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Data Scientist III <br><sub>🏢 United Kingdom • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Field Account Executive - Sweden (Rem... <br><sub>🌐 Remote - Sweden • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Inbound Sales Team Lead <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Technical Support Engineer - EMEA <br><sub>🏢 United Kingdom • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Sales Account Executive, Major UK <br><sub>🏢 City of London Corporation, GBR - H • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Software Engineer, Data Platform <br><sub>🏢 London, UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Account Executive - International  <br><sub>🏢 London, England - Remote - Hybrid • EMEA</sub> | $109k–$144k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Staff Software Engineer, Agent... <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Staff Software Engineer, AI Foundations <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Research Engineer (Rendering/Graphics) <br><sub>🏢 United Kingdom, London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Support Engineer Level 3 - MDM <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Engineer II - Athlete Performance (Fu... <br><sub>🌐 Remote - London, United Kingdom • EMEA</sub> | $67k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Legal Counsel  (German-Speaking) <br><sub>🌐 Remote - Spain (Remote) • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Staff Backend Engineer, SF Extensibil... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Backend Engineer <br><sub>🌐 Remote - UK • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Paul McClean Graduate Trainee Programme <br><sub>🌐 Remote - UK • EMEA</sub> | $43k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Key Account Director - Gaming & Betti... <br><sub>🏢 London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Execution Trader - Commodities <br><sub>🏢 London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | German speaking Account Director (Pub... <br><sub>🏢 United Kingdom • EMEA</sub> | $1000k/year | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | PR & Social Media Coordinator - South... <br><sub>🏢 Malta • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Observability Systems Engineer <br><sub>🌐 Remote - Serbia • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Strategic Account Executive (French S... <br><sub>🏢 London • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Global Quality Intern (Supplier & Cus... <br><sub>🏢 Lisbon • EMEA</sub> |  | 5h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Account Executive <br><sub>🌐 Remote - UK • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Senior InfoSec Specialist - Regulator... <br><sub>🏢 Cambridge, MA - Hybrid - Europe * • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Autonomous GTM Lead <br><sub>🏢 Tel Aviv, Tel Aviv District, Israel • EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Data Engineer <br><sub>🏢 EMEA</sub> |  | 6h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Customer Success Manager, Middle East <br><sub>🏢 Dubai • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Digital Forensics & Incident Response... <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Senior HR Business Partner (fixed-ter... <br><sub>🌐 Remote - (Europe) • EMEA</sub> | $39k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Remote Sales Development Representati... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Sales & Partnerships Manager <br><sub>🏢 London - On-site • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Head of Fraud Solutions - EMEA  <br><sub>🏢 London • EMEA</sub> | $42k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | AI Engineer - Agents <br><sub>🌐 Remote - Spain (Remote) • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Enterprise Account Executive, Benelux <br><sub>🏢 London • EMEA</sub> | $260k–$312k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Revenue Associate, RevOps <br><sub>🏢 London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Regional Sales Director, EMEA <br><sub>🏢 London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Project Controls Manager - Rail <br><sub>🌐 Remote - UK • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Departmental People Partner - Platforms <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Specialist, Employer Brand <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Staff Qualification Engineer <br><sub>🏢 Hybrid/Remote - Europe (incl. UK) - • EMEA</sub> | $162k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Head of FP& A (Transport ) <br><sub>🌐 Remote - UK • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Global Alliance Director, APAC <br><sub>🏢 Europe, Middle East, and Africa • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Account Executive, Existing Customers... <br><sub>🏢 London, UK • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Customer Success Manager I Paris <br><sub>🌐 Remote - London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Customer Success Manager I London <br><sub>🌐 Remote - London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Account Executive, Enterprise - Logis... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Producer - Stumble Guys! <br><sub>🏢 GB - Dundee, United Kingdom - Hybri • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Point72 Academy Coffee Chats — Class ... <br><sub>🏢 United Kingdom • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | VP of Infrastructure Finance (Forward... <br><sub>🏢 London, UK • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Solution Consultant, Connect EMEA <br><sub>🏢 Paris, France • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Payroll Manager (maternity cover) <br><sub>🏢 London - Hybrid • EMEA</sub> | $405k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Social & Community Director, Esquire <br><sub>🏢 LONDON, Greater London, United King • EMEA</sub> | $65k–$78k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Field Service Technician (Maintenance... <br><sub>🏢 Liverpool Region, United Kingdom • EMEA</sub> | $46k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Field Service Technician (Maintenance... <br><sub>🏢 Cambridge Region, United Kingdom • EMEA</sub> | $46k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Field Service Technician (Installatio... <br><sub>🏢 Wrexham Region, United Kingdom • EMEA</sub> | $46k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Field Service Technician (Installatio... <br><sub>🏢 Nottingham Region, United Kingdom • EMEA</sub> | $46k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Field Service Technician (Installatio... <br><sub>🏢 Bradford Region, United Kingdom • EMEA</sub> | $46k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Field Service Team Lead (Installation... <br><sub>🏢 Southampton Region, United Kingdom • EMEA</sub> | $54k/year | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Marketing Executive - Product ... <br><sub>🏢 Dubai • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Compliance Assurance Manager <br><sub>🏢 London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Senior Compliance Advisory Manager <br><sub>🏢 London • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Accountant <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Technical Support Engineer <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Director Sales <br><sub>🏢 Maidstone, United Kingdom • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Flight Test Operator <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Product Manager, Payments <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 8h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Enterprise BDR I London <br><sub>🌐 Remote - EMEA • EMEA</sub> | $58k–$78k/year | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Strategic Initiatives Lead – Office o... <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Cloud Platform & Automation Engineer <br><sub>🏢 Kyiv, Ukraine - Hybrid • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Product Security Engineer <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Forward Deployed Engineer <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Principal Mission Operations Training... <br><sub>🏢 Bordeaux, France • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Software Engineer in Machine Learning <br><sub>🌐 Remote - Zürich, Zürich, Switzerlan • EMEA</sub> | $62k/year | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior CRO Specialist <br><sub>🏢 Frankfurt • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Strategy & Operations Lead <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Web3 Fullstack Engineer <br><sub>🏢 Serbia • EMEA</sub> |  | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Engineering Manager <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> | $135k–$146k/year | 9h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Business Development Representative  <br><sub>🏢 London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Regional Director - Enterprise Expansion <br><sub>🏢 GB-London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Head of Support Engineering (Remote E... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Business Operations <br><sub>🌐 Remote - London • EMEA</sub> | $1216k/year | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Engineering Lead - Typescript <br><sub>🏢 IRIS Remote, UK - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Model Developer <br><sub>🏢 London (hybrid) - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Mobile Engineering Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Product Designer <br><sub>🏢 London, UK • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Manager, Business Continuity Planning <br><sub>🏢 London - Hybrid • EMEA</sub> | $22k/year | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Engineering Manager, IT Engineering <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Senior Test Engineer <br><sub>🏢 Hybrid/Remote - Europe (incl. UK) - • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Solution Architect - Finance Systems ... <br><sub>🏢 London - Commercial - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Channel Account Manager <br><sub>🌐 Remote - Switzerland - Remote • EMEA</sub> | $170k/year | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Technical Team Lead - STFC <br><sub>🏢 ES - Barcelona, Spain; GB - United  • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Solutions Engineer EMEA, Graph... <br><sub>🌐 Remote - Prague, Czechia • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Technical Program Manager - Business ... <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | AI Staff Application Security Enginee... <br><sub>🌐 Remote - United Kingdom (Remote) • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | AI Staff Application Security Enginee... <br><sub>🌐 Remote - Sweden (Remote) • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | AI Staff Application Security Enginee... <br><sub>🌐 Remote - Spain (Remote) • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | AI Staff Application Security Enginee... <br><sub>🌐 Remote - Republic of Ireland (Remot • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | AI Staff Application Security Enginee... <br><sub>🌐 Remote - Germany (Remote) • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Performance Media Manager - Audience ... <br><sub>🌐 Remote - London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Marketing Technology Manager <br><sub>🌐 Remote - London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Digital Experience Manager <br><sub>🌐 Remote - London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Sales Engineer (Spanish Speaking) <br><sub>🌐 Remote - UK - Remote • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Junior Sales Representative - German ... <br><sub>🌐 Remote - Austria, Germany, Spain, U • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Junior Sales Representative - DACH (f... <br><sub>🌐 Remote - Austria, Germany, Spain, U • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Marketing Manager <br><sub>🏢 Dubai • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Account Director (Public Sector) <br><sub>🏢 United Kingdom • EMEA</sub> | $1000k/year | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | (Senior) Commercial Customer Success ... <br><sub>🏢 Hybrid/Remote Netherlands - Hybrid • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | VIP Business Developer - UK <br><sub>🏢 London • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Senior Talent Lead <br><sub>🏢 London (GB) • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Member of Technical Staff — Inference <br><sub>🏢 Paris, France, France • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Group engineering manager of ML & AI ... <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 12h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Software Engineer - Storage En... <br><sub>🌐 Remote - Portugal • EMEA</sub> | $61k–$96k/year | 14h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior Staff Machine Learning Enginee... <br><sub>🏢 United Kingdom • EMEA</sub> |  | 15h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Forward Deployed Engineer  <br><sub>🏢 London • EMEA</sub> |  | 15h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Platform Engineer (DevOps) <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 15h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Customer Success Engineering Manager ... <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 15h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Associate General Counsel, B2B Enterp... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 18h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Partner Development Director <br><sub>🏢 Paris • EMEA</sub> |  | 18h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Front-end Engineer <br><sub>🌐 Remote - Bucharest, Bucharest, Roma • EMEA</sub> | $100k/year | 18h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Customer Success Manager (MENA) <br><sub>🏢 Riyadh, Ar Riyadh, Saudi Arabia • EMEA</sub> |  | 18h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Strategic Key Account Executive <br><sub>🏢 UK: London (7 Devonshire Square) -  • EMEA</sub> |  | 21h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Solutions Engineer (UK) <br><sub>🌐 Remote - UK • EMEA</sub> |  | 21h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Director of Risk Solution Line <br><sub>🏢 UK - Hybrid - Hybrid • EMEA</sub> | $416k/year | 21h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Associate Backend Engineer <br><sub>🌐 Remote - UK • EMEA</sub> |  | 21h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Product Manager - Local Paymen... <br><sub>🏢 Amsterdam • EMEA</sub> |  | 21h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior React Native Engineer <br><sub>🌐 Bucharest, Bucharest, ro Apply Seni • EMEA</sub> |  | 22h | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | AI Scientist, Safety - Paris/London <br><sub>🏢 Paris • EMEA</sub> | $540k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Talent Associate <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Director of Delivery, Applied AI <br><sub>🌐 Remote - London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Founding Commercial Account Executive <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> | $432k+/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | EMEA Channel Account Manager <br><sub>🏢 UK / DE / FR • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Account Executive (UK/I) <br><sub>🏢 UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Product Solutions Consultant <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | GTM Ops PubSec - EMEA <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | GTM Operations - Europe <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Staff Software Engineer, Product <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Finance Engineer <br><sub>🌐 Remote - EMEA • EMEA</sub> | $137k–$221k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Director, Corporate Marketing <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Applied AI Architect, Perplexity Comp... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | VP of Performance <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior Implementation Consultant, EMEA <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Obstetrician-Gynecologist  - Germany <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Enterprise Account Executive <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Meteorologist (Wed-Sun 6am-2pm GMT) R... <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Associate, Equity – Multifamily & BTR... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Marketing Demand Generation Manager, ... <br><sub>🌐 Remote - United Kingdom/Remote • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Sales Development Representative - Lo... <br><sub>🏢 Hybrid- London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Associate, Equity – PBSA (London) <br><sub>🏢 London • EMEA</sub> | $120k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Mechanical and Industrialisation Engi... <br><sub>🏢 Stockholm, Sweden • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Founding Engineer <br><sub>🏢 England, England, United Kingdom • EMEA</sub> | $130k–$195k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Principal Configuration Manager <br><sub>🏢 Munich , Bavaria, Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Principal Systems Engineer (d/f/m) <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Beauty Account Management Senior Spec... <br><sub>🏢 Riyadh • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Full-stack Product Engineer <br><sub>🏢 Zürich, Zürich, Switzerland - Hybri • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Pharmacovigilance Safety Consultant <br><sub>🌐 Remote - Italy • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Game Lead <br><sub>🏢 Paris, Île-de-France, France - Hybr • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Influencer Manager <br><sub>🏢 EMEA</sub> | $167k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior QA Engineer - Manual Testing a... <br><sub>🌐 Remote - Spain • EMEA</sub> | $43k–$54k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Veeva Practice Lead <br><sub>🏢 Barcelona - Hybrid • EMEA</sub> | $65k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Sales Engineer <br><sub>🌐 Remote - Milan, Italy • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Software Engineer <br><sub>🌐 Remote - Poland, Poland • EMEA</sub> | $5k–$8k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Growth Product Manager (AI RnD) <br><sub>🌐 Remote - Kyiv • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Customer Success Director – South Europe <br><sub>🏢 Paris - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior II Platform Cloud Engineer <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Senior II Full-Stack Engineer (Front-... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | KYB - Onboarding Analyst (Philippines) <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Brand Marketing Manager <br><sub>🌐 Remote - EMEA • EMEA</sub> | $116k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Full-Stack Engineer - New Cust... <br><sub>🏢 London - Hybrid • EMEA</sub> | $104k–$143k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Research Analyst - China Focus <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Head of Growth Marketing <br><sub>🏢 London - Hybrid • EMEA</sub> | $432k+/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Founder's Associate GTM <br><sub>🏢 London • EMEA</sub> | $189k+/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Bioengineer, Protein Characterization <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Bioengineer, Binding Assays <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Lab Technician / Research Associate, ... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Lab Technician / Research Associate, ... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Sourcing Operations Specialist <br><sub>🌐 Remote - Ukraine, Remote • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Founders Associate <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Lead Data Scientist, Pricing <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Customer Engineer <br><sub>🏢 London, UK (Hybrid) - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Graphic Designer - Packaging  <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Data Modelling Consultant <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Director, Product Manager – Product I... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior GenAI Engineer (UK) <br><sub>🏢 UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Privacy Counsel <br><sub>🌐 Remote - Netherlands • EMEA</sub> | $250k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Head of Engineering <br><sub>🏢 New York, New York, United States • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Graduate Credit & Strategy Analyst <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior BMS Controls Engineer - Techni... <br><sub>🏢 Milan Office - Hybrid • EMEA</sub> | $126k–$160k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Enterprise Business Development Repre... <br><sub>🏢 UK – London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Channel Account Manager, EMEA <br><sub>🌐 Remote - UK, Remote • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Software Engineer, Coding Agents <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Tech Lead, Agent Quality <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Client Delivery Lead - Resiflex  <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Manager, Solutions Consulting <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Manager, AI Capability & Learning <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Enterprise Account Executive III - Oi... <br><sub>🌐 Remote - EMEA • EMEA</sub> | $281k–$454k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Finance Manager <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Customer Education Specialist (German... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Reverse Logistics Coordinator <br><sub>🏢 Leeds, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | AIT Manager - UK <br><sub>🏢 Inverness, Highland, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Sales Development Representative <br><sub>🌐 Remote - United Kingdom (Remote) • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Senior Technical Director  <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Manager, SDR <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Solutions Architect - NL <br><sub>🌐 Remote - Netherlands • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Solutions Architect - ISR <br><sub>🌐 Remote - Israel • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Lead / Director of Product, Health <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior Procurement Manager <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Salesforce Administrator <br><sub>🌐 Remote - France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Team Manager - Customer Solutions Team <br><sub>🏢 Manchester, England, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Compliance Officer and MLRO- ADGM <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Manager, Capital Projects <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | EMEA Tax Compliance Lead <br><sub>🏢 Dublin, IE - Hybrid • EMEA</sub> | $384k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Manager, Software Development (EDI) <br><sub>🏢 Edinburgh, UK • EMEA</sub> | $21k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Software Engineer - (Backend, Python ... <br><sub>🏢 London (GB) • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | AI & Automation Engineer <br><sub>🏢 Europe, Romania - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Fundraising Manager - Science & Tech ... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Account Executive <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior DevOps Engineer <br><sub>🏢 Ukraine • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Data Engineer <br><sub>🌐 Remote - Poland, Ukraine • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | TPS Intern <br><sub>🏢 Bordeaux, France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Solution Engineer - Atlassian ... <br><sub>🏢 Spain • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | O&M Coordinator- Madrid <br><sub>🏢 Madrid, Spain • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Data Scientist, Central Data P... <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Growth and Social Lead, Tech Safari <br><sub>🌐 Remote - Kenya, Nigeria - Europe * • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | MSK Teletherapy Physical Therapist / ... <br><sub>🌐 Remote - Millsboro, DE • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Head of Product – ATB (Above the Box) <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Customer Success Manager, Public Sect... <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Product Marketing Manager, AI Native ... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Marketing Campaign Executive (... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior DevOps Engineer <br><sub>🌐 Remote - European Union • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Product Manager, AI <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Manager, TPRM <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Content Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Flight Software Engineer <br><sub>🏢 Reading, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Head of Compliance Data Science & Tec... <br><sub>🌐 Remote - United Kingdom - Remote • EMEA</sub> | $250k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Head of Enterprise Marketing  <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Environments Designer <br><sub>🏢 London, United Kingdom; Manchester, • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Field Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Consultant - Capital Projects <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Talent Acquisition Partner, Commercial <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Marketing Demand Generation Manager, ... <br><sub>🌐 Remote - United Kingdom/Remote • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | AI Full-Stack Engineer (Creative Tech... <br><sub>🏢 Kyiv, Ukraine • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Finance Manager <br><sub>🌐 Remote - Zilch UK • EMEA</sub> | $540k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Research Scientist Intern - GAIA Worl... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Graduate Transfer Operations Analyst <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Business Development Representative -... <br><sub>🏢 Amsterdam Office • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Partner Solutions Architect <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Product Manager - Defence <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Data Engineer <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior Product Performance Associate  <br><sub>🏢 United Kingdom (Hybrid) - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Associate General Counsel <br><sub>🌐 Remote - \| United Kingdom • EMEA</sub> | $220k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Senior Software Engineer - Member of ... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Marketing Analyst - Growth & P... <br><sub>🏢 Hybrid - London - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Senior Growth Marketer - Belgium 🇧🇪  <br><sub>🌐 Remote • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | System Engineering Manager, Strategic... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | QA Engineer <br><sub>🏢 United Kingdom - Southampton • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Tax & Entity Structuring Manager <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Internal Audit Manager (UK and Intern... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Product Manager, Merchant Selection <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Enterprise Account Executive - EMEA <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Frontend Developer - Angular / React ... <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Talent Acquisition Partner FTC, Engin... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Backend Java Engineer (Mid-Level) <br><sub>🏢 UK - Glasgow - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Head of Product <br><sub>🌐 Remote - United Kingdom, United Sta • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior DevOps Engineer (NXJ-223) <br><sub>🌐 Remote - Kyiv, Kyiv region, Ukraine • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior BI Data Scientist <br><sub>🌐 Remote - Lisboa, Lisbon, Portugal • EMEA</sub> | $65k–$81k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Baubarkeitsanalyst:in (w/m/d) <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Sales Development Representative, DACH <br><sub>🌐 Remote - Europe * • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | AI Engineer I (Conversational Intelig... <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Business Analytics Manager - C... <br><sub>🏢 EMEA; Sliema, Malta • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Senior Finance Executive <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Lead Big Data Engineer <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Software Engineer, Metadata Ex... <br><sub>🏢 Warsaw, Poland • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Intern Communications & PR (m/f/d) <br><sub>🏢 Berlin, Berlin, Germany • EMEA</sub> | $904k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior People Business Partner <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> | $67k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | MLOps Engineer <br><sub>🏢 Bristol, Bristol, United Kingdom -  • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Senior Software Engineer <br><sub>🌐 Remote - France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░ | Senior Mobile Engineer (iOS) - Market... <br><sub>🏢 Paris • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Workplace Coordinator <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Deployment Lead - UAE <br><sub>🏢 Abu Dhabi, UAE - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Business Development Representative  <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Solutions Architect <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Account Executive  <br><sub>🏢 London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Client Operations Lead <br><sub>🏢 London, UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | Senior Software Engineer - AI Agents <br><sub>🏢 London - Hybrid • EMEA</sub> | $104k–$156k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Product Solutions Consultant - German... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░ | Director of Sales (EMEA) <br><sub>🏢 United Kingdom • EMEA</sub> | $350k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░ | Senior Channel Partner Manager, EMEA <br><sub>🌐 Remote - Europe • EMEA</sub> | $156k–$208k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░ | GTM Engineer <br><sub>🌐 Remote - UK • EMEA</sub> | $147k/year | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░░ | Account Executive, Geo Enterprise - S... <br><sub>🏢 France • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░░░░ | Partner Activation Lead, EMEA <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Sales Development Representative (SDR... <br><sub>🌐 Remote - London • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░ | Senior Manager, Global Events <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░░░░░ | Software Engineer, Data Search (Inter... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| ░░░░ | Sales Strategy & Planning Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 1d | 🔒 [Pro](https://wagey.gg/pricing?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_51420257bda06cba" alt="" height="16"> GetYourGuide | Head of Strategy and Revenue Ops — Pa... <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/b4137f2a8294b3c8-head-of-strategy-and-revenue-ops-partnerships-at-getyourguide?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_dd8820a05dc9239e" alt="" height="16"> TransferGo | Customer Support Specialist <br><sub>🏢 Vilnius, Lithuania • EMEA</sub> | $19k/year | 2d | [Apply](https://wagey.gg/jobs/ff0bf1ca55e0c88d-customer-support-specialist-at-transfergo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=2c6ee24b09816a6f" alt="" height="16"> openai | Marketing Technology & Operations Lea... <br><sub>🏢 Dublin, Ireland • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/9507f3123e12064b-marketing-technology-operations-lead-emea-at-openai?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> light-inc | Talent Engineer <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1ad60d932fdbc2c2-talent-engineer-at-light-inc?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> light-inc | Talent Partner, GTM & Customer Success <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/6856e2139cef0382-talent-partner-gtm-customer-success-at-light-inc?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=64ce6913c7a33dc1" alt="" height="16"> delinea | VP, EMEA South <br><sub>🌐 Remote - Home Office (France) • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/20f272ddd3398c0a-vp-emea-south-at-delinea?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=336349cdcc4ca56f" alt="" height="16"> datatonic | Head of Agentic Solutions <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8eedfb74909bac08-head-of-agentic-solutions-at-datatonic?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9733cabbee8c428e" alt="" height="16"> checkatrade | Programme Manager (Trade)  <br><sub>🏢 Moorgate London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c079d6643c7e66c3-programme-manager-trade-at-checkatrade?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> adapty-io | Account Executive (Europe) <br><sub>🌐 Remote - Spain • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/929be2c8a71c24e3-account-executive-europe-at-adapty-io?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_d2b320f76fe7785d" alt="" height="16"> aaru | Deployment Lead, Alliances, EMEA <br><sub>🏢 Europe, Middle East, and Africa • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/527eec3ea73ddd2a-deployment-lead-alliances-emea-at-aaru?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_f592189209948060" alt="" height="16"> Profound | Solutions Consultant (French-speaking) <br><sub>🏢 London, England • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/add377cee972de47-solutions-consultant-french-speaking-at-profound?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=17ac8517127f57ea" alt="" height="16"> Qualysoft | Senior Data Engineer <br><sub>🏢 Bucharest • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/cb23ad1f24111652-senior-data-engineer-at-qualysoft?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=88500646afed085c" alt="" height="16"> propellerhead | Move to New Zealand - Product Strategist <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/929bb3782af4ef87-move-to-new-zealand-product-strategist-at-propellerhead?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_00ad4acf2e1beb4a" alt="" height="16"> Wizz | Android Software Engineer <br><sub>🌐 Remote - Paris, Île-de-France, Fran • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e4f03cbc3b163ca4-android-software-engineer-at-wizz?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9dd3d6d859551a9e" alt="" height="16"> Semperis | Customer Success Manager <br><sub>🏢 Madrid, Spain - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/66c776698db9fff8-customer-success-manager-at-semperis?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_14b2c75a46941a7f" alt="" height="16"> uforce | Mechanical Technician – Maritime / USV <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/858f41ad7036d6ac-mechanical-technician-maritime-usv-at-uforce?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_731950049dba9cde" alt="" height="16"> ultralytics | SDR Team Lead <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/255453c8fe00df6b-sdr-team-lead-at-ultralytics?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9e80fe752f08e15c" alt="" height="16"> trainline | Treasury Analyst <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/42ac6a9eedd679ec-treasury-analyst-at-trainline?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_b9b2977511246d52" alt="" height="16"> talentful | Principal GTM Recruiter <br><sub>🏢 London Hybrid - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/40393ee03fb2d015-principal-gtm-recruiter-at-talentful?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_f7e2ecf09625bdf9" alt="" height="16"> teya | Data Analyst - Treasury <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/41d533ad386cf156-data-analyst-treasury-at-teya?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=054edcc26b7825d3" alt="" height="16"> relationrx | Research Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/b32593dc1117f62d-research-engineer-at-relationrx?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> quantumdiamonds | Global Service Specialist - Semicondu... <br><sub>🏢 Munich HQ • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/4fca356d9b04fe49-global-service-specialist-semiconductor-equipment-f-m-d-at-quantumdiamonds?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=f8f709fc92edb941" alt="" height="16"> nory | Talent Partner (Commercial) <br><sub>🏢 London - Hybrid - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/92775602721542a1-talent-partner-commercial-at-nory?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=d5df6f9e5bc8cf58" alt="" height="16"> griffin | Operational Risk Associate <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ae026cc13f0ec523-operational-risk-associate-at-griffin?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=0d6f7d4cbf5d538f" alt="" height="16"> i6 | Tech Lead - Android <br><sub>🌐 Remote - United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/94be645c7fc76e1c-tech-lead-android-at-i6?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> harmonic-security-inc | Customer Success Manager  <br><sub>🏢 London, England - Hybrid - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c47f0e996fa6f1bc-customer-success-manager-at-harmonic-security-inc?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=6ca268371eeb5d93" alt="" height="16"> constructor | Sales Development Representative, Ibe... <br><sub>🌐 Remote - EMEA • EMEA</sub> | $80k–$120k/year | 2d | [Apply](https://wagey.gg/jobs/b47ab5e6d95ebb61-sales-development-representative-iberia-at-constructor?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=585f04e58555fbff" alt="" height="16"> axelera | Commercial Counsel — AI Hardware <br><sub>🏢 Hybrid/Remote - Europe (incl. UK) - • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/f5ab89c64b6f625c-commercial-counsel-ai-hardware-at-axelera?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_2eb00ed20c1c3aa0" alt="" height="16"> arrive | B2B Account Manager  <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/864f10e13df31d0a-b2b-account-manager-at-arrive?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=e1a4853e20500ecb" alt="" height="16"> Perk | Indirect Tax Manager <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/45109fb83edf329b-indirect-tax-manager-at-perk?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> SpaceX_Global | Forward Deployed Strategist, EMEA <br><sub>🏢 London, England • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/9155d7dbfb362169-forward-deployed-strategist-emea-at-spacex-global?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Sterlington, PLLC | Senior Legal Business Development & M... <br><sub>🌐 Remote - London, England, United Ki • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/07e3f279007eb001-senior-legal-business-development-marketing-manager-at-sterlington-pllc?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> PlayStation Global | Systems Security Analyst (18m FTC) <br><sub>🏢 United Kingdom, Liverpool • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c399120f491979b1-systems-security-analyst-18m-ftc-at-playstation-global?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=3de6dc063dbc7ab9" alt="" height="16"> SharkNinja | Social Sharks: Social Acceleration (E... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/94629e13bf199d74-social-sharks-social-acceleration-early-talent-at-sharkninja?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=3de6dc063dbc7ab9" alt="" height="16"> SharkNinja | Social Sharks: Content Creator (In-Fr... <br><sub>🏢 London, United Kingdom - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/6b0b16fec8abab89-social-sharks-content-creator-in-front-of-camera-ai-at-sharkninja?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_7fc8c134cb87841c" alt="" height="16"> Everpure | System Engineering Manager, Commercial <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e737ae61ad51a9b1-system-engineering-manager-commercial-at-everpure?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_791e3fc3ba17d885" alt="" height="16"> Kerv | LAN Deployment Engineer <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8cce7df3547ba8d6-lan-deployment-engineer-at-kerv?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Genius Sports | Lead Officiating Manager – Norway (SAOT) <br><sub>🏢 Remote - Norway - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/deed53b2066555e9-lead-officiating-manager-norway-saot-at-genius-sports?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=fed6c0b1015ec284" alt="" height="16"> Everway | Director, Data Engineering <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/d492d31bab7598aa-director-data-engineering-at-everway?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Element Biosciences | Lab Manager - Zurich <br><sub>🏢 Europe: Switzerland • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/00e98269ef5a8e41-lab-manager-zurich-at-element-biosciences?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=f5709af03c9b28dc" alt="" height="16"> DRW | Business Enablement Specialist - Cumb... <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2d0161b690461d01-business-enablement-specialist-cumberland-at-drw?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_5abae5cf5025cd0c" alt="" height="16"> Doxim | Implementation Specialist - Quadient/... <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/3b45c599ffe1ebe1-implementation-specialist-quadient-inspire-former-gmc-at-doxim?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=69f8efd7b273ebc7" alt="" height="16"> Deliveroo | Head of Marketing - Middle East <br><sub>🏢 Dubai, United Arab Emirates • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/56de3ac3c30d2cdf-head-of-marketing-middle-east-at-deliveroo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_5abae5cf5025cd0c" alt="" height="16"> Doxim | Implementation Specialist - Quadient,... <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e99173572ac63f36-implementation-specialist-quadient-exstream-dialogue-opentext-at-doxim?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=32cf9d9c8d3d42fb" alt="" height="16"> DataCamp | Curriculum Manager - Software Enginee... <br><sub>🏢 Belgium; Portugal; United Kingdom;  • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/245a6e9419c0a65e-curriculum-manager-software-engineering-at-datacamp?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=32cf9d9c8d3d42fb" alt="" height="16"> DataCamp | Curriculum Manager - Microsoft Power ... <br><sub>🏢 Belgium; Portugal; United Kingdom;  • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ca64e9807b868d15-curriculum-manager-microsoft-power-platform-copilot-at-datacamp?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_3f8fad5d3f9cc9a5" alt="" height="16"> Box | Graduate Sales Development Representa... <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/a3ed4144eccd5597-graduate-sales-development-representative-at-box?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_16bd5424dc82ecaf" alt="" height="16"> Baringa | Learning and Development Business Par... <br><sub>🏢 London, United Kingdom; Remote, Uni • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2bd6c9de0ef5a0dd-learning-and-development-business-partner-at-baringa?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Anduril Industries | Senior Flight Test Engineer  <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c778687dfd976ae7-senior-flight-test-engineer-at-anduril-industries?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Anduril Industries | Flight Test Pilot G3 <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/cd4282d26de0e527-flight-test-pilot-g3-at-anduril-industries?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Anduril Industries | Flight Test Engineer <br><sub>🏢 Llanbedr, Wales, United Kingdom; Lo • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e248d7275fae1fcc-flight-test-engineer-at-anduril-industries?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_0a74973ae85cb3d1" alt="" height="16"> ALO | Senior Accountant, EMEA <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c9ba4a2e11813608-senior-accountant-emea-at-alo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_0a74973ae85cb3d1" alt="" height="16"> ALO | Director of Accounting, EMEA <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/3b406be70a7c270e-director-of-accounting-emea-at-alo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=6c6959dd9f172672" alt="" height="16"> Adyen | Event Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/b2c2fcb9ceed561b-event-marketing-manager-at-adyen?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=c48069074504fb84" alt="" height="16"> crosslaketech | Growth Operations Manager <br><sub>🏢 London, England • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c45f6d525d7ef110-growth-operations-manager-at-crosslaketech?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=fb15cc796428affb" alt="" height="16"> intropic | Equity L/S Client & Growth Intern <br><sub>🏢 London UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/20b450e563f631c0-equity-l-s-client-growth-intern-at-intropic?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_51420257bda06cba" alt="" height="16"> GetYourGuide | Data Engineering Manager, Finance <br><sub>🏢 Berlin, Berlin, Germany - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/31a0d41a9c9fd03e-data-engineering-manager-finance-at-getyourguide?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=268d66b053232b6e" alt="" height="16"> Eucalyptus | Lead Product Designer, London, UK <br><sub>🏢 UK - HQ - London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/4225f9dc7bba1a4b-lead-product-designer-london-uk-at-eucalyptus?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=0253bb7160ca8658" alt="" height="16"> Airwallex | Founding Account Executive, SME & Gro... <br><sub>🏢 Barcelona, Catalonia, Spain • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c9abea470235942a-founding-account-executive-sme-growth-italy-at-airwallex?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=09f410efc0e1bf14" alt="" height="16"> Unlimit | Senior Account Manager (Acquiring) <br><sub>🏢 Limassol • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8b8842b5d8acd921-senior-account-manager-acquiring-at-unlimit?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_14b2c75a46941a7f" alt="" height="16"> uforce | Electrical Systems Engineer – Maritim... <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/dfe3c687f5e5e42c-electrical-systems-engineer-maritime-usv-at-uforce?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_14b2c75a46941a7f" alt="" height="16"> uforce | Production Technician – Maritime / USV <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/66ce2638ae94b6b0-production-technician-maritime-usv-at-uforce?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> roadsurfer.com | Mobile Campervan Technician – London,... <br><sub>🏢 Manchester • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c578c5e6c8f0f9ef-mobile-campervan-technician-london-bristol-manchester-m-f-d-at-roadsurfer-com?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=189a080b747c753f" alt="" height="16"> roompricegenie | Remote Sales Development Representati... <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/288d83cfc75fc931-remote-sales-development-representative-international-markets-m-f-d-at-roomprice?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_82d451ed4a151ed4" alt="" height="16"> pairs | Senior Account Executive, Venture Cap... <br><sub>🏢 United Kingdom • EMEA</sub> | $300k/year | 2d | [Apply](https://wagey.gg/jobs/9a301f9e682d04c8-senior-account-executive-venture-capital-at-pairs?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=be5589a997bd79b3" alt="" height="16"> menlosecurity | Sales Engineer <br><sub>🏢 EMEA - Israel • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/7055d639d90af4f3-sales-engineer-at-menlosecurity?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=be5589a997bd79b3" alt="" height="16"> menlosecurity | Regional Sales Manager <br><sub>🏢 EMEA - Israel • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/911b34c48bcb5119-regional-sales-manager-at-menlosecurity?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_505d9eb8ce33e014" alt="" height="16"> legora | GTM Team Lead (SMB) <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8d154a2df03015b8-gtm-team-lead-smb-at-legora?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> light-inc | Agentic Finance Manager <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2053864f14ac4d22-agentic-finance-manager-at-light-inc?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_505d9eb8ce33e014" alt="" height="16"> legora | GTM Manager (SMB) <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/241d5c0c07bcd603-gtm-manager-smb-at-legora?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=1fefa82e416bb02b" alt="" height="16"> granola | Account Executive <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/99610f46edcfadbd-account-executive-at-granola?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=530d5fbc54cd09f3" alt="" height="16"> frontify | Senior Product Marketing Manager <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/73b65902da1d4bbb-senior-product-marketing-manager-at-frontify?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=d561c7c03c1f2831" alt="" height="16"> faculty | Senior Data Engineer <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/5d91661d891aa5fa-senior-data-engineer-at-faculty?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=65fecd73ee0d627f" alt="" height="16"> attio | Senior Design Engineer  <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/10e981885865325a-senior-design-engineer-at-attio?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=96916dd0d509b583" alt="" height="16"> OnHires | Senior Technical Interviewer (Node.js... <br><sub>🌐 Remote - Europe (remote) • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c8af036af0eb69f2-senior-technical-interviewer-node-js-nestjs-at-onhires?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=02558a70324e7c4f" alt="" height="16"> Alan | Pharmacien (contrat freelance) 🇫🇷 <br><sub>🌐 Remote - France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/f2f7f70a002a2a67-pharmacien-contrat-freelance-at-alan?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9f179d7a94dea09b" alt="" height="16"> Zuora | Sr Customer Solution Engineer, Workda... <br><sub>🏢 London, Greater London, England, Un • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/eeb6787a2f0c56b2-sr-customer-solution-engineer-workday-financial-management-fins-at-zuora?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=2ee6d380176d09b3" alt="" height="16"> Wheely | Marketplace Operations Manager <br><sub>🏢 London, England, United Kingdom • EMEA</sub> | $65k–$84k/year | 2d | [Apply](https://wagey.gg/jobs/38f900254793befb-marketplace-operations-manager-at-wheely?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=5f295bce38d311f2" alt="" height="16"> Planet | Senior Solutions Architect I, Pre-Sales <br><sub>🌐 Remote - Italy • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/33ec3c995e0d8ad9-senior-solutions-architect-i-pre-sales-at-planet?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> NexGen Cloud | Infrastructure Security Engineer - Ca... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/a998cef07d152e81-infrastructure-security-engineer-canada-at-nexgen-cloud?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> NexGen Cloud | Infrastructure Security Engineer - UK <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c99538ac042dd266-infrastructure-security-engineer-uk-at-nexgen-cloud?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> NexGen Cloud | Infrastructure Security Engineer - Au... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/00731ce4e568ba5c-infrastructure-security-engineer-australia-at-nexgen-cloud?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> NexGen Cloud | Account Executive, Compute Partnerships <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/3568014eb07e5297-account-executive-compute-partnerships-at-nexgen-cloud?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_543b2ef9c4b3e26b" alt="" height="16"> HeliosX | Data Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/2bd72dad012759f7-data-engineer-at-heliosx?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=6cfe61694ee1bb13" alt="" height="16"> Found | Customer Success Manager - Employer <br><sub>🌐 Remote - Europe * • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c5bf262de07b9360-customer-success-manager-employer-at-found?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=fed6c0b1015ec284" alt="" height="16"> Everway | People Systems Specialist (12 Month, ... <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/020058f97f2b21a3-people-systems-specialist-12-month-ftc-at-everway?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=fed6c0b1015ec284" alt="" height="16"> Everway | Senior Data Analyst <br><sub>🌐 Remote - UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/66908892ff1be7da-senior-data-analyst-at-everway?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> dmg events | Marketing Executive <br><sub>🏢 Dubai • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/b36c61577a468050-marketing-executive-at-dmg-events?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Blank Street | Junior Brand Designer, UK <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/cacd2d1f4bea1427-junior-brand-designer-uk-at-blank-street?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_0a74973ae85cb3d1" alt="" height="16"> ALO | Accounts Payable Specialist <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/43c3013f3d301648-accounts-payable-specialist-at-alo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=d99ce2bd2ed86268" alt="" height="16"> Pragmatike | Engineering Manager - AI Product <br><sub>🏢 Yerevan, Armenia, Armenia - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/a3ed7bbebee92c6c-engineering-manager-ai-product-at-pragmatike?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_9ba3266da878f770" alt="" height="16"> JUPUS | Head of Product <br><sub>🌐 Remote - Cologne, North Rhine-Westp • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/de45f9ab0f8c1a3a-head-of-product-at-jupus?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_6a1eaa654c37b833" alt="" height="16"> Sophos | Senior Channel Account Executive - Cl... <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ee593114cd647bcc-senior-channel-account-executive-cloud-and-technology-alliances-at-sophos?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=0a2a96e9612925ac" alt="" height="16"> Roadsurfer | Project Manager SAP (m/w/d) <br><sub>🏢 Munich, Bavaria, Germany • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/fe55b333e188eafc-project-manager-sap-m-w-d-at-roadsurfer?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_b50f48bc53daa496" alt="" height="16"> Aleroy | SRE Lead <br><sub>🏢 Abu Dhabi, Abu Dhabi, United Arab E • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c9360a7a9ebd2076-sre-lead-at-aleroy?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=f5b8982c02430aea" alt="" height="16"> Lodgify | Product Data Analyst <br><sub>🌐 Remote - Barcelona - Cataluña • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/89825dac872a0274-product-data-analyst-at-lodgify?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=8d26d007f5648f6c" alt="" height="16"> Helsing | Computational Aerodynamics Engineer <br><sub>🏢 Munich • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/05484bcc53d71e85-computational-aerodynamics-engineer-at-helsing?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_a6a08e2aeff64dd4" alt="" height="16"> zilch | Senior FP&A Analyst <br><sub>🏢 Zilch UK - Hybrid • EMEA</sub> | $539k/year | 2d | [Apply](https://wagey.gg/jobs/32f23ac45915b2c4-senior-fp-a-analyst-at-zilch?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_731950049dba9cde" alt="" height="16"> ultralytics | Enterprise SDR <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1d09f1ab73872726-enterprise-sdr-at-ultralytics?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=36286633acf8d241" alt="" height="16"> trustly | Partner & Account Manager <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ac53f76b9898dfe3-partner-account-manager-at-trustly?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=36286633acf8d241" alt="" height="16"> trustly | Partnerships Lead, EU <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/03ec7dfae63946fe-partnerships-lead-eu-at-trustly?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> thought-machine | Technical Programme Manager - London <br><sub>🏢 United Kingdom, London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/a2737d2902e5de5f-technical-programme-manager-london-at-thought-machine?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_b8ff9c018f7278d3" alt="" height="16"> supercell | Senior Automation Engineer, Device Farms <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/80f013fcb9339040-senior-automation-engineer-device-farms-at-supercell?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=7419a9c7a4616ef8" alt="" height="16"> splitmetrics | Senior Product Manager - Data <br><sub>🌐 Remote - Europe Time Zones • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/db17410b341d3a6e-senior-product-manager-data-at-splitmetrics?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=28c69b4cba5681d5" alt="" height="16"> shield | Senior Staff Marketing Events Manager <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/615b079acf0c0378-senior-staff-marketing-events-manager-at-shield?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=28c69b4cba5681d5" alt="" height="16"> shield | Staff Forward Deployed Engineer <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/94088ff81b8814cb-staff-forward-deployed-engineer-at-shield?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=28c69b4cba5681d5" alt="" height="16"> shield | Forward Deployed Engineer II <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/5978bcf92269987f-forward-deployed-engineer-ii-at-shield?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_ebab206a8691268b" alt="" height="16"> qorelo | Services Sales Lead UK (f/m/d) <br><sub>🏢 United Kingdom - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ea5cb8790d4e6a2c-services-sales-lead-uk-f-m-d-at-qorelo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_ebab206a8691268b" alt="" height="16"> qorelo | SAP Senior Consultant/Manager (f/m/d) <br><sub>🌐 Remote - UK • EMEA</sub> | $83k/year | 2d | [Apply](https://wagey.gg/jobs/bcd0c16e990c82ca-sap-senior-consultant-manager-f-m-d-at-qorelo?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=2c6ee24b09816a6f" alt="" height="16"> openai | EMEA Product Marketing Manager, ChatGPT <br><sub>🏢 Paris, France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/6a640e9d152dc987-emea-product-marketing-manager-chatgpt-at-openai?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> mistral.ai | HR People Ops EMEA (DACH / Nordics) <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/f5f8d235a2f0ed35-hr-people-ops-emea-dach-nordics-at-mistral-ai?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_0fa4a69ee55c8d27" alt="" height="16"> kaluza | Product Specialist - 12 month FTC <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $61k–$76k/year | 2d | [Apply](https://wagey.gg/jobs/03b9ee7be36e1642-product-specialist-12-month-ftc-at-kaluza?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_cf86ba85efd64af8" alt="" height="16"> actcareers | Finance Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/37e5979e4a8d3191-finance-manager-at-actcareers?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=40387c71e3b25366" alt="" height="16"> accurx | People Partner - GTM <br><sub>🏢 London (Shoreditch) • EMEA</sub> | $65k–$91k/year | 2d | [Apply](https://wagey.gg/jobs/3837b5724ba27c9a-people-partner-gtm-at-accurx?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> The Economist Group | Senior Product Marketing Executive <br><sub>🏢 London - Commercial - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/ecf9a9ed5b0afd13-senior-product-marketing-executive-at-the-economist-group?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> The Economist Group | Product Marketing Senior Lead <br><sub>🏢 London - Commercial - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/79f80b61a1d46be7-product-marketing-senior-lead-at-the-economist-group?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=7c6483ddcd99eb11" alt="" height="16"> NICE | Technical Sales Enablement Manager <br><sub>🏢 United Kingdom - London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/d3c603398aa46ff3-technical-sales-enablement-manager-at-nice?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_b5422351def434d8" alt="" height="16"> MAP | Associate Director – AI Transformation  <br><sub>🏢 London, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/409fbafe7b6f1f97-associate-director-ai-transformation-at-map?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=547d4588770ce9de" alt="" height="16"> KnowBe4 | Marketing Intern (Demand Generation) ... <br><sub>🏢 London, England, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/37ea374f3f4c6cd9-marketing-intern-demand-generation-located-in-london-at-knowbe4?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=c48c466c2e002de1" alt="" height="16"> GoCardless | Account Executive, Emerging, UK&I <br><sub>🏢 Leeds, UK • EMEA</sub> | $1000k+/year | 2d | [Apply](https://wagey.gg/jobs/f2db35365c1675e0-account-executive-emerging-uk-i-at-gocardless?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Financial Times | Graphics journalist, Visual and Data ... <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/146cd64947cb4b6b-graphics-journalist-visual-and-data-desk-contract-role-at-financial-times?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9f3fda2fef6dda85" alt="" height="16"> Canonical | Tax Senior Associate <br><sub>🌐 Remote - EMEA • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/4f00be417aa322c4-tax-senior-associate-at-canonical?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=7dee29b5a922a634" alt="" height="16"> BVNK | Senior Software Engineer (Backend): S... <br><sub>🏢 Europe - Hybrid • EMEA</sub> | $157k/year | 2d | [Apply](https://wagey.gg/jobs/017a05c92ff1728d-senior-software-engineer-backend-security-at-bvnk?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Banyan Software | Atamis - Senior Account Manager <br><sub>🏢 Cardiff, Wales, United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/4ac9478567ef74a5-atamis-senior-account-manager-at-banyan-software?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=556dcd26a54fb752" alt="" height="16"> Anthropic | Office Experience Coordinator - Distr... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $117k/year | 2d | [Apply](https://wagey.gg/jobs/8430a137c5ecc6b8-office-experience-coordinator-distributed-offices-at-anthropic?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=556dcd26a54fb752" alt="" height="16"> Anthropic | Applied AI Architect, Beneficial Depl... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> | $214k/year | 2d | [Apply](https://wagey.gg/jobs/c930ec8d087bc80c-applied-ai-architect-beneficial-deployments-global-education-at-anthropic?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> air up | Senior Performance Marketing Manager <br><sub>🌐 Remote - Germany • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8945e57023ce3a96-senior-performance-marketing-manager-at-air-up?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=ef64a87c44fa08af" alt="" height="16"> zopa | Lead iOS Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/e5bf153cebb497c1-lead-ios-engineer-at-zopa?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> global-cxm | Authorising Engineer <br><sub>🏢 Europe • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/cceedcaf7d3078ec-authorising-engineer-at-global-cxm?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_2cb24e66d1b7f59b" alt="" height="16"> appsamurai | Sales Account Executive (Remote) <br><sub>🌐 Remote - Warsaw • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/cb13b367a115c8a4-sales-account-executive-remote-at-appsamurai?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=ef64a87c44fa08af" alt="" height="16"> zopa | Lead Android Engineer <br><sub>🏢 London - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c23e66532a071b62-lead-android-engineer-at-zopa?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> wgsn | Business Development Associate - Ital... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/aee487cdc3cd9eda-business-development-associate-italian-speaking-at-wgsn?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_71e592988241686e" alt="" height="16"> storiogroup | Principal Product Analyst <br><sub>🏢 London, UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/c49f10ce96b22590-principal-product-analyst-at-storiogroup?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> wgsn | Business Development Associate - Germ... <br><sub>🏢 London, UK - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/9433f06d54072c04-business-development-associate-german-speaking-at-wgsn?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=aa21fbea3313b0cb" alt="" height="16"> malt | Global Account Manager - DACH <br><sub>🏢 Munich - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/7cd4fc5a4e602c92-global-account-manager-dach-at-malt?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=27f08504c8e23c89" alt="" height="16"> capital | Head of Compliance Europe <br><sub>🏢 Limassol, Cyprus - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/4bdd4463c53144fc-head-of-compliance-europe-at-capital?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=70661d5491a273a4" alt="" height="16"> Qualio | Talent Acquisition Director <br><sub>🌐 Remote - Europe • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/7a5b48124db5245d-talent-acquisition-director-at-qualio?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=8dfad6c2c0682665" alt="" height="16"> Smartsheet | Software Engineer - Mobile iOS <br><sub>🌐 Remote - -REMOTE, BULGARIA- • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1424a88bf2c881bc-software-engineer-mobile-ios-at-smartsheet?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> AI Security Institute | Software Engineer <br><sub>🌐 Remote - London, UK • EMEA</sub> | $84k–$188k/year | 2d | [Apply](https://wagey.gg/jobs/08cfa554e023f0f7-software-engineer-at-ai-security-institute?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> 4PS UK | Global Trainee Program - Outperformer... <br><sub>🏢 UK • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1414a1bee21fcdc8-global-trainee-program-outperformer-software-business-track-hilti-at-4ps-uk?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=aaed0c15fc029489" alt="" height="16"> Whatnot | Interim Senior Communications Manager... <br><sub>🌐 Remote - United Kingdom, Germany • EMEA</sub> | $138k–$162k/year | 2d | [Apply](https://wagey.gg/jobs/58b042bbaf4fb107-interim-senior-communications-manager-germany-fixed-term-at-whatnot?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=aaed0c15fc029489" alt="" height="16"> Whatnot | Creator Marketing Manager, UK <br><sub>🌐 Remote - Germany, United Kingdom • EMEA</sub> | $78k–$117k/year | 2d | [Apply](https://wagey.gg/jobs/8ae594be3148e83f-creator-marketing-manager-uk-at-whatnot?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_6a1eaa654c37b833" alt="" height="16"> sophos | Senior Enterprise Account Executive <br><sub>🏢 Dubai, United Arab Emirates - Hybri • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/8a9a2490ac140807-senior-enterprise-account-executive-at-sophos?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_98c265447e26a8b7" alt="" height="16"> omaze | Director of Data  <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/0afc9375bd679c6d-director-of-data-at-omaze?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_505d9eb8ce33e014" alt="" height="16"> legora | Treasury Manager <br><sub>🏢 United Kingdom • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/82dd169ee516d29b-treasury-manager-at-legora?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_606dc88cdad288fd" alt="" height="16"> SESAMm | Legal & Compliance Counsel (M/F) <br><sub>🏢 United Kingdom (Remote or Hybrid, L • EMEA</sub> | $208k/year | 2d | [Apply](https://wagey.gg/jobs/224453327b9ab0ce-legal-compliance-counsel-m-f-at-sesamm?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Nuitée | Senior Data Analyst <br><sub>🏢 Europe (remote) - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/da2f925e10d4597e-senior-data-analyst-at-nuit-e?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_5abae5cf5025cd0c" alt="" height="16"> Doxim | Application Programmer <br><sub>🌐 Remote - South Africa • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/a5d94b3acd33e1dc-application-programmer-at-doxim?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=ffbbbdc6d3c35321" alt="" height="16"> Bybit | Data Analysis Analyst <br><sub>🏢 Abu Dhabi, UAE • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/92b3284dc7b81a38-data-analysis-analyst-at-bybit?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Pennylane SAS | Senior AI Engineer 🇪🇺 <br><sub>🌐 Remote - France • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/567252ef7782fdd4-senior-ai-engineer-at-pennylane-sas?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Pennylane SAS | Senior International Accountant <br><sub>🏢 France, Metropolitan - Hybrid • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/9c87e3612eee4a0d-senior-international-accountant-at-pennylane-sas?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_c932857ebed3ff6c" alt="" height="16"> Veeva | Business Consultant – Life Sciences Q... <br><sub>🌐 Remote - Austria, Belgium, Bulgaria • EMEA</sub> | $68k–$103k/year | 2d | [Apply](https://wagey.gg/jobs/a90266f5e7cc1e43-business-consultant-life-sciences-quality-at-veeva?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=ab38ef58120ee95c" alt="" height="16"> Welltech | Senior Business Development Manager (... <br><sub>🏢 Ukraine • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/5d1370ca71e11a75-senior-business-development-manager-payments-at-welltech?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=co_c9d88668c69a8fee" alt="" height="16"> Ketch | CX Engineer (Remote <br><sub>🏢 London • EMEA</sub> | $91k–$117k/year | 2d | [Apply](https://wagey.gg/jobs/e74710e245003bd6-cx-engineer-remote-at-ketch?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=14f1f9729a8142e8" alt="" height="16"> Via | Algorithm Researcher <br><sub>🏢 London • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/1eefb95829e0c4b1-algorithm-researcher-at-via?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=470e03c04b764e29" alt="" height="16"> Mollie | Junior Employment Counsel <br><sub>🏢 Amsterdam, Noord-Holland, Netherlan • EMEA</sub> |  | 2d | [Apply](https://wagey.gg/jobs/85f6539009366fee-junior-employment-counsel-at-mollie?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9adc4c161a1907e9" alt="" height="16"> lemfi | Senior iOS Engineer - Wealth & Issuing  <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/f9dfbd7c37acca62-senior-ios-engineer-wealth-issuing-at-lemfi?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?id=9adc4c161a1907e9" alt="" height="16"> lemfi | Senior Android Engineer - Wealth & Is... <br><sub>🏢 London • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/48d7eb4d12ab44fc-senior-android-engineer-wealth-issuing-at-lemfi?ref=github) |
+| <img src="https://wagey.gg/api/company-logo?name=_placeholder" alt="" height="16"> Shift Technology | Engineering Manager <br><sub>🏢 France - Paris - Hybrid • EMEA</sub> |  | 3d | [Apply](https://wagey.gg/jobs/01fedea989d36c57-engineering-manager-at-shift-technology?ref=github) |
 
 
 ---
@@ -529,6 +529,7 @@ Last 42 updates. Full history in each repo's [commit log](https://github.com/7-o
 
 | Time (UTC) | Main | EMEA | APAC |
 |---|---|---|---|
+| 8-Dec-2026 21:17 UTC | [`20744e8`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/20744e8035a2ce860ef23a35054023c2c4ad9773) 30,168 | [`5e82576`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/5e825766ce7d48876d273192c873b9d3655167ba) 9,480 | [`026ad4f`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/026ad4f6d8065e96c235e55425e3e3fa5ee572c1) 3,353 |
 | 7-Dec-2026 22:44 UTC | [`5af0747`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/5af0747380e146167e4f459785d3ab2a31492f5a) 30,553 | [`ca514fb`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/ca514fb59d8bc43849c2308a5d7fdc0e9dafffaa) 9,704 | [`b49ffbe`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/b49ffbe20298bbd237499e4fa9753afe76892dc0) 3,352 |
 | 6-Dec-2026 17:47 UTC | [`42bd6a9`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/42bd6a91dc4bf4225b6f5a300a9bb42365b06ce5) 30,091 | [`c2aee5b`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/c2aee5b184e8c3cd525252f42bdb12b48a33c777) 9,560 | [`27097ad`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/27097ad4e163a79bcd5576e34f563f06f83353ec) 3,306 |
 | 5-Dec-2026 17:54 UTC | [`4f20282`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/4f202825876eb63755beee76dfc600868c74a6d1) 29,505 | [`0284210`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/02842106839d5940606d149c4699c369fa6b03f7) 9,305 | [`77e4a74`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/77e4a748189848f99f14606f05f4760a2b20beb5) 3,274 |
@@ -570,9 +571,8 @@ Last 42 updates. Full history in each repo's [commit log](https://github.com/7-o
 | 29-Oct-2026 16:01 UTC | [`3e073c7`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/3e073c7fbe2b52e8da12483e6e7118c859340f48) 26,283 | [`d2242c5`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/d2242c57339c52d43840882e8ff43c4cb632013b) 8,446 | [`d1bd2e4`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/d1bd2e4eac9214898b812b1213b4a50f96068dc1) 2,750 |
 | 28-Oct-2026 15:56 UTC | [`549cc89`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/549cc8929c0d09ae1d79367a77dc31627c9f48a6) 26,335 | [`6f976c8`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/6f976c8946bf8e66b031864aecd05fffb2605930) 8,380 | [`bd4f230`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/bd4f230308dde726fe6939420348b5a92f9ec1cc) 2,788 |
 | 27-Oct-2026 15:17 UTC | [`8aef8bb`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/8aef8bbdc2db05e921ce457373794b0e149375b8) 26,267 | [`476f2e3`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/476f2e37f1b253c53e65320ae07226f21a2108c7) 8,362 | [`7cce3b0`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/7cce3b06ace09ca4143d6d625b462cb9470648e3) 2,775 |
-| 26-Oct-2026 16:03 UTC | [`dfd9f2b`](https://github.com/7-of-9/wagey-gg-remote-tech-jobs/commit/dfd9f2bf13d0ccf2538424eaa5edb42b2fe98cc1) 26,022 | [`1677e92`](https://github.com/7-of-9/wagey-gg-remote-tech-emea-jobs/commit/1677e9207502735270e3f4343127108316556972) 8,332 | [`30020bc`](https://github.com/7-of-9/wagey-gg-remote-tech-apac-jobs/commit/30020bc49814794bf1fd22bc094d3b58b8887adc) 2,735 |
 
 
 *Updated daily. Powered by [wagey.gg](https://wagey.gg?ref=github).*
 
-<sub>Generated 8-Dec-2026 21:17 UTC · 15s · © 2026 Dominic Morris</sub>
+<sub>Generated 9-Dec-2026 23:59 UTC · 24s · © 2026 Dominic Morris</sub>
